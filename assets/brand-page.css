@@ -1,0 +1,132 @@
+/*
+  Estilos compartidos por las tres páginas interiores provisionales.
+  Cada <body> elige sus colores usando una clase: brand-sea, brand-cake o brand-paper.
+*/
+
+.brand-page {
+  --brand: #36c6b0;
+  --brand-dark: #063c43;
+  min-height: 100vh;
+  margin: 0;
+  color: #071c22;
+  background: #fff8ed;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+.brand-page.brand-cake {
+  --brand: #f4a9bd;
+  --brand-dark: #6f2248;
+}
+
+.brand-page.brand-paper {
+  --brand: #b9e85e;
+  --brand-dark: #25175e;
+}
+
+.brand-shell {
+  width: min(calc(100% - 2rem), 980px);
+  margin: 0 auto;
+  padding: 1.25rem 0 4rem;
+}
+
+.brand-back {
+  display: inline-flex;
+  padding: 0.65rem 1rem;
+  color: #071c22;
+  background: white;
+  border: 2px solid #071c22;
+  border-radius: 999px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.brand-back:hover {
+  background: var(--brand);
+}
+
+.brand-hero {
+  min-height: 650px;
+  margin-top: 1.25rem;
+  padding: clamp(2rem, 7vw, 6rem);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+  color: white;
+  background: var(--brand-dark);
+  border-radius: 2rem;
+}
+
+.brand-hero::after {
+  content: "";
+  position: absolute;
+  right: -7rem;
+  bottom: -9rem;
+  width: 26rem;
+  height: 26rem;
+  background: var(--brand);
+  border: 3rem solid rgba(255,255,255,0.18);
+  border-radius: 50%;
+}
+
+.brand-hero__label,
+.brand-hero h1,
+.brand-hero p,
+.brand-hero a {
+  position: relative;
+  z-index: 1;
+}
+
+.brand-hero__label {
+  margin: 0 0 1rem;
+  color: var(--brand);
+  font-size: 0.8rem;
+  font-weight: 900;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.brand-hero h1 {
+  max-width: 700px;
+  margin: 0;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(3.5rem, 9vw, 7rem);
+  letter-spacing: -0.065em;
+  line-height: 0.86;
+}
+
+.brand-hero__intro {
+  max-width: 580px;
+  margin: 2rem 0;
+  color: rgba(255,255,255,0.78);
+  font-size: 1.1rem;
+  line-height: 1.65;
+}
+
+.brand-action {
+  width: fit-content;
+  padding: 0.85rem 1.2rem;
+  color: #071c22;
+  background: var(--brand);
+  border-radius: 999px;
+  font-weight: 900;
+  text-decoration: none;
+}
+
+.brand-note {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background: white;
+  border: 2px dashed #071c22;
+  border-radius: 1.25rem;
+  line-height: 1.6;
+}
+
+.brand-note h2 { margin-top: 0; }
+.brand-note p:last-child { margin-bottom: 0; }
+
+@media (max-width: 650px) {
+  .brand-shell { width: min(calc(100% - 1rem), 980px); }
+  .brand-hero { min-height: 560px; border-radius: 1.4rem; }
+}
