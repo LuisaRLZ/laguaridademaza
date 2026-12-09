@@ -194,6 +194,13 @@ a {
   box-shadow: var(--shadow);
 }
 
+.business-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
 .eyebrow {
   margin: 0 0 1rem;
   font-size: 0.8rem;
