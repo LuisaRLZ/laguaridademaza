@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Catálogo de pasteles | M Repostería</title>
+  <meta
+    name="description"
+    content="Busca diseños de pasteles por número, nombre o tipo en el catálogo de M Repostería."
+  >
+  <meta name="theme-color" content="#a92f5f">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./catalogo-pasteles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#catalogo">Saltar al catálogo</a>
+
+  <!-- ====================== BARRA SUPERIOR ====================== -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="./indexreposteria.html" aria-label="Volver a M Repostería">
+        <img src="../assets/logo-m-reposteria.png" alt="" width="58" height="58">
+        <span>
+          <strong>M Repostería</strong>
+          <small>Catálogo de pasteles</small>
+        </span>
+      </a>
+
+      <button
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        <span class="menu-button__bars" aria-hidden="true"></span>
+        <span class="menu-button__text">Explorar</span>
+      </button>
+
+      <nav class="main-nav" id="main-navigation" aria-label="Navegación del catálogo">
+        <a class="main-nav__link" href="https://familiamaza.com/">← Familia Maza</a>
+        <a class="main-nav__link" href="./indexreposteria.html">Inicio</a>
+        <a class="main-nav__link main-nav__link--soon" href="./indexreposteria.html#proximamente">
+          Menú <span>Pronto</span>
+        </a>
+        <a class="main-nav__link main-nav__link--active" href="./catalogo-pasteles.html">Pasteles</a>
+        <a class="main-nav__link main-nav__link--soon" href="./indexreposteria.html#proximamente">
+          Panes y Pastes <span>Pronto</span>
+        </a>
+        <a
+          class="main-nav__button main-nav__button--whatsapp"
+          href="https://wa.me/523313981078?text=Hola%2C%20vengo%20desde%20el%20cat%C3%A1logo%20de%20pasteles%20de%20M%20Reposter%C3%ADa."
+          target="_blank"
+          rel="noopener"
+        >WhatsApp</a>
+        <a class="main-nav__button main-nav__button--call" href="tel:+523313981078">Llamar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ========================== PORTADA ========================== -->
+    <section class="catalog-hero" aria-labelledby="catalog-title">
+      <div class="catalog-hero__copy">
+        <a class="back-link" href="./indexreposteria.html">← Volver a M Repostería</a>
+        <p class="eyebrow">Catálogo de diseños</p>
+        <h1 id="catalog-title">Encuentra el pastel<br><em>que estabas imaginando.</em></h1>
+        <p>
+          Busca por número, nombre o estilo. Puedes escribir algo tan específico
+          como <strong>“flores rosas”</strong> o tan desesperadamente humano como
+          <strong>“pastel para adulto”</strong>. Nosotros nos encargamos del resto.
+        </p>
+      </div>
+
+      <div class="catalog-hero__art" aria-hidden="true">
+        <div class="cake-illustration">
+          <span class="cake-illustration__candle"></span>
+          <span class="cake-illustration__flame"></span>
+          <span class="cake-illustration__top"></span>
+          <span class="cake-illustration__middle"></span>
+          <span class="cake-illustration__bottom"></span>
+          <span class="cake-illustration__plate"></span>
+        </div>
+        <span class="art-tag art-tag--one">Cumpleaños</span>
+        <span class="art-tag art-tag--two">Flores</span>
+        <span class="art-tag art-tag--three">Infantil</span>
+        <span class="art-spark art-spark--one">✦</span>
+        <span class="art-spark art-spark--two">✿</span>
+      </div>
+    </section>
+
+    <!-- ====================== BUSCADOR Y FILTROS ====================== -->
+    <section class="catalog-section" id="catalogo" aria-labelledby="results-title">
+      <div class="search-panel">
+        <div class="search-box">
+          <label for="cake-search">Buscar un diseño</label>
+          <div class="search-box__field">
+            <svg viewBox="0 0 24 24" aria-hidden="true">
+              <circle cx="11" cy="11" r="7"></circle>
+              <path d="m20 20-4-4"></path>
+            </svg>
+            <input
+              id="cake-search"
+              type="search"
+              placeholder="Ej. 014, margaritas, mujer, aniversario…"
+              autocomplete="off"
+              enterkeyhint="search"
+            >
+            <button class="clear-search" type="button" aria-label="Borrar búsqueda" hidden>×</button>
+          </div>
+          <small>Busca por número, nombre, categoría o palabra clave.</small>
+        </div>
+
+        <div class="filter-box">
+          <label for="type-filter">Filtrar por tipo</label>
+          <select id="type-filter">
+            <option value="todos">Todos los diseños</option>
+          </select>
+          <small>Las categorías aparecen automáticamente al agregar diseños.</small>
+        </div>
+      </div>
+
+      <div class="category-chips" id="category-chips" aria-label="Filtros rápidos por categoría">
+        <!-- JavaScript coloca aquí los botones de categorías. -->
+      </div>
+
+      <div class="results-heading">
+        <div>
+          <p class="eyebrow">Resultados</p>
+          <h2 id="results-title">Diseños disponibles</h2>
+        </div>
+        <p class="results-count" id="results-count" role="status" aria-live="polite">Cargando catálogo…</p>
+      </div>
+
+      <!--
+        NO AGREGUES LAS IMÁGENES DIRECTAMENTE AQUÍ.
+
+        Los pasteles se generan solos desde el archivo “catalogo-data.js”.
+        Dentro de ese archivo encontrarás instrucciones y ejemplos muy claros.
+        Sí: Robot-kun dejó migajas de pan para que Luisa del Futuro no muera
+        abandonada en el bosque de JavaScript.
+      -->
+      <div class="cake-grid" id="cake-grid"></div>
+
+      <div class="empty-state" id="empty-state" hidden>
+        <div class="empty-state__flower" aria-hidden="true">✿</div>
+        <h3 id="empty-title">Todavía estamos subiendo diseños</h3>
+        <p id="empty-message">
+          Nuestro catálogo se está llenando de azúcar y fotografías. Mientras
+          tanto, puedes escribirnos y contarnos qué pastel estás buscando.
+        </p>
+        <button class="reset-button" id="reset-filters" type="button" hidden>Mostrar todos los diseños</button>
+        <a
+          class="whatsapp-link"
+          href="https://wa.me/523313981078?text=Hola%2C%20estoy%20buscando%20un%20dise%C3%B1o%20de%20pastel."
+          target="_blank"
+          rel="noopener"
+        >Preguntar por WhatsApp</a>
+      </div>
+    </section>
+
+    <!-- ======================== AYUDA AL CLIENTE ======================== -->
+    <section class="catalog-help">
+      <div>
+        <p class="eyebrow">¿No apareció la criatura de tus sueños?</p>
+        <h2>Podemos ayudarte a buscar otra idea.</h2>
+      </div>
+      <p>
+        Envíanos una captura, una descripción o el número del diseño más parecido.
+        El catálogo sirve como referencia; podemos revisar cambios de color,
+        temática y decoración según disponibilidad.
+      </p>
+      <a
+        href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20ayuda%20para%20elegir%20un%20dise%C3%B1o%20de%20pastel."
+        target="_blank"
+        rel="noopener"
+      >Pedir ayuda por WhatsApp →</a>
+    </section>
+  </main>
+
+  <!-- ===================== VISTA GRANDE DEL DISEÑO ===================== -->
+  <dialog class="cake-dialog" id="cake-dialog" aria-labelledby="dialog-title">
+    <button class="cake-dialog__close" type="button" aria-label="Cerrar vista del diseño">×</button>
+    <div class="cake-dialog__image" id="dialog-image"></div>
+    <div class="cake-dialog__copy">
+      <span class="cake-dialog__number" id="dialog-number"></span>
+      <h2 id="dialog-title"></h2>
+      <p id="dialog-description"></p>
+      <div class="cake-dialog__tags" id="dialog-tags"></div>
+      <a class="cake-dialog__whatsapp" id="dialog-whatsapp" href="#" target="_blank" rel="noopener">
+        Preguntar por este diseño
+      </a>
+    </div>
+  </dialog>
+
+  <footer class="site-footer">
+    <a class="site-footer__brand" href="./indexreposteria.html">
+      <img src="../assets/logo-m-reposteria.png" alt="" width="48" height="48">
+      <span><strong>M Repostería</strong><small>Hecho en familia</small></span>
+    </a>
+    <p>© <span id="current-year">2026</span> M Repostería · Guadalajara, Jalisco.</p>
+    <a href="https://familiamaza.com/">Conoce Familia Maza →</a>
+  </footer>
+
+  <!--
+    ORDEN IMPORTANTE:
+    1. catalogo-data.js contiene TUS diseños y es el archivo que editarás.
+    2. catalogo-pasteles.js contiene el buscador. Normalmente no necesitas tocarlo.
+  -->
+  <script src="./catalogo-data.js"></script>
+  <script src="./catalogo-pasteles.js"></script>
+</body>
+</html>
