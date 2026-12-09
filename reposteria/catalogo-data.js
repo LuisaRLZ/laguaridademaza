@@ -86,25 +86,25 @@ window.CATALOGO_PASTELES = [
   {
     publicar: true,
     numero: "001",
-    nombre: "Margaritas rosas",
-    tipos: ["cumpleaños", "adulto", "mujer", "flores", "rosa", "elegante"],
+    nombre: "Pastel largo rectangular con flores",
+    tipos: ["cumpleaños", "adulto", "mujer", "flores", "elegante", "largo"],
     imagen: "./catalogo/pastel-001-margaritas.png",
-    descripcion: "Pastel rosa con margaritas blancas y detalles delicados."
+    descripcion: "Pastel largo rectangular con adorno elegante de flores."
   },
   {
     publicar: true,
     numero: "002",
-    nombre: "Fiesta de dinosaurios",
-    tipos: ["cumpleaños", "infantil", "niño", "dinosaurios", "verde"],
+    nombre: "Pastel de Baby Shower de conejito",
+    tipos: ["cumpleaños", "infantil", "niña", "conejo", "baby shower"],
     imagen: "./catalogo/pastel-002-dinosaurios.png",
-    descripcion: "Diseño infantil en tonos verdes inspirado en dinosaurios."
+    descripcion: "Diseño de baby shower de conejo."
   },
     {
     publicar: true,
     numero: "003",
-    nombre: "Elegancia dorada",
-    tipos: ["cumpleaños", "adulto", "mujer", "hombre", "dorado", "elegante"],
+    nombre: "Cupcakes de Luna",
+    tipos: ["cumpleaños", "cupcakes", "adulto", "mujer", "niña", "luna", "elegante"],
     imagen: "./catalogo/pastel-003-dorado.png",
-    descripcion: "Diseño sobrio con acabado claro y detalles dorados."
+    descripcion: "Hermosos cupcakes con formas de luna de pasta."
   }
 ];
