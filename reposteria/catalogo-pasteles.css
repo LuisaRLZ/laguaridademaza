@@ -64,6 +64,15 @@ img {
   max-width: 100%;
 }
 
+/*
+  Respeta siempre el atributo hidden que JavaScript usa para ocultar botones,
+  filtros y mensajes. El !important evita que un display posterior lo reviva
+  como zombi visual.
+*/
+[hidden] {
+  display: none !important;
+}
+
 .skip-link {
   position: fixed;
   z-index: 1000;
