@@ -1,28 +1,282 @@
 <!doctype html>
-<html lang="es">
+<html lang="es-MX">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>M de Margarita · Repostería</title>
-  <meta name="description" content="Pasteles y postres para tus celebraciones en Guadalajara.">
-  <link rel="stylesheet" href="../assets/brand-page.css">
-</head>
-<body class="brand-page brand-cake">
-  <main class="brand-shell">
-    <a class="brand-back" href="../">Volver a las tres marcas</a>
 
-    <section class="brand-hero">
-      <p class="brand-hero__label">Repostería · Página provisional</p>
-      <!-- Si deciden usar M Repostería, solo reemplaza estas tres palabras. -->
-      <h1>M de Margarita</h1>
-      <p class="brand-hero__intro">Pasteles, postres y detalles dulces preparados para celebrar. Este espacio está listo para recibir catálogo, sabores, tamaños y pedidos.</p>
-      <a class="brand-action" href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20informaci%C3%B3n%20de%20la%20reposter%C3%ADa.">Cotizar por WhatsApp</a>
+  <title>M Repostería | Pasteles, pan, café y más en Guadalajara</title>
+  <meta
+    name="description"
+    content="Bienvenidos a M Repostería: pasteles, gelatinas, donas, pastes, café, roles de canela y cupcakes en Guadalajara."
+  >
+  <meta name="theme-color" content="#a92f5f">
+
+  <!-- Tipografías. Si algún día quieres cambiarlas, este es el lugar. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet">
+
+  <!-- Los estilos exclusivos de la repostería viven aquí. -->
+  <link rel="stylesheet" href="./styles.css">
+</head>
+
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <!-- ====================== BARRA SUPERIOR ====================== -->
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="./indexreposteria.html" aria-label="Inicio de M Repostería">
+        <img src="../assets/logo-m-reposteria.png" alt="" width="58" height="58">
+        <span class="brand__name">M Repostería</span>
+      </a>
+
+      <!-- Este botón aparece únicamente en celulares. -->
+      <button
+        class="menu-button"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        <span class="menu-button__bars" aria-hidden="true"></span>
+        <span class="menu-button__text">Explorar</span>
+      </button>
+
+      <nav class="main-nav" id="main-navigation" aria-label="Navegación de M Repostería">
+        <a class="main-nav__link main-nav__link--family" href="https://familiamaza.com/">
+          ← Familia Maza
+        </a>
+
+        <!--
+          Estas tres opciones llevan al aviso de "próximamente" por ahora.
+          Cuando construyamos cada página, cambiaremos solamente sus href.
+        -->
+        <a class="main-nav__link main-nav__link--soon" href="#proximamente">
+          Menú <span>Pronto</span>
+        </a>
+        <a class="main-nav__link main-nav__link--soon" href="#proximamente">
+          Catálogo de pasteles <span>Pronto</span>
+        </a>
+        <a class="main-nav__link main-nav__link--soon" href="#proximamente">
+          Panes y Pastes <span>Pronto</span>
+        </a>
+
+        <a
+          class="main-nav__button main-nav__button--whatsapp"
+          href="https://wa.me/523313981078?text=Hola%2C%20vengo%20desde%20la%20p%C3%A1gina%20de%20M%20Reposter%C3%ADa%20y%20quisiera%20informaci%C3%B3n."
+          target="_blank"
+          rel="noopener"
+        >WhatsApp</a>
+        <a class="main-nav__button main-nav__button--call" href="tel:+523313981078">Llamar</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- ========================== PORTADA ========================== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__copy">
+        <a class="family-link" href="https://familiamaza.com/">
+          <span aria-hidden="true">←</span> Volver a Familia Maza
+        </a>
+
+        <p class="eyebrow">Hecho en familia · Guadalajara</p>
+        <h1 id="hero-title">Un pequeño gusto<br><em>hace grande el día.</em></h1>
+        <p class="hero__intro">
+          Bienvenidos a M Repostería. Estamos preparando un espacio lleno de
+          pasteles, pan recién hecho, café y antojos dulces —con uno que otro
+          paste salado infiltrado en la fiesta.
+        </p>
+
+        <div class="hero__actions">
+          <a
+            class="button button--primary"
+            href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20M%20Reposter%C3%ADa."
+            target="_blank"
+            rel="noopener"
+          >Escríbenos por WhatsApp</a>
+          <a class="button button--secondary" href="#antojos">Conoce lo que viene</a>
+        </div>
+
+        <p class="hero__note">
+          <span aria-hidden="true">✦</span>
+          Próximamente abriremos nuestro menú y catálogo en línea.
+        </p>
+      </div>
+
+      <div class="hero__visual" aria-label="Logo de M Repostería rodeado de nuestros productos">
+        <span class="hero__flower hero__flower--one" aria-hidden="true">✿</span>
+        <span class="hero__flower hero__flower--two" aria-hidden="true">✿</span>
+        <span class="hero__sprinkle hero__sprinkle--one" aria-hidden="true"></span>
+        <span class="hero__sprinkle hero__sprinkle--two" aria-hidden="true"></span>
+
+        <div class="logo-stage">
+          <div class="logo-stage__ring"></div>
+          <img
+            src="../assets/logo-m-reposteria.png"
+            alt="M Repostería, monograma rosa con una margarita"
+            width="1120"
+            height="1128"
+          >
+        </div>
+
+        <span class="product-bubble product-bubble--cake">Pasteles</span>
+        <span class="product-bubble product-bubble--coffee">Café</span>
+        <span class="product-bubble product-bubble--bread">Pan recién hecho</span>
+      </div>
     </section>
 
-    <section class="brand-note">
-      <h2>Zona todavía en construcción 🍰</h2>
-      <p>Esta página es independiente: puedes llenarla con fotografías y precios de la repostería sin convertir el HTML principal en un tamal de veinte mil líneas.</p>
+    <!-- ===================== PRODUCTOS PLANEADOS ===================== -->
+    <section class="products" id="antojos" aria-labelledby="products-title">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">Dulce, salado y cafecito</p>
+          <h2 id="products-title">Aquí habrá antojos<br>para todos los humores.</h2>
+        </div>
+        <p>
+          Ésta es una probadita de lo que estamos preparando. Los sabores,
+          tamaños, diseños y precios llegarán con el menú completo.
+        </p>
+      </div>
+
+      <div class="product-grid">
+        <article class="product-card product-card--featured">
+          <span class="product-card__number">01</span>
+          <div class="product-card__icon" aria-hidden="true">🎂</div>
+          <h3>Pasteles</h3>
+          <p>Para cumpleaños, celebraciones o para el muy válido evento de “hoy se me antojó”.</p>
+        </article>
+
+        <article class="product-card">
+          <span class="product-card__number">02</span>
+          <div class="product-card__icon" aria-hidden="true">🍮</div>
+          <h3>Gelatinas</h3>
+          <p>Frescas, ligeras y listas para ponerle color a la mesa.</p>
+        </article>
+
+        <article class="product-card">
+          <span class="product-card__number">03</span>
+          <div class="product-card__icon" aria-hidden="true">🍩</div>
+          <h3>Donas</h3>
+          <p>Suavecitas, alegres y peligrosamente fáciles de desaparecer.</p>
+        </article>
+
+        <article class="product-card product-card--dark">
+          <span class="product-card__number">04</span>
+          <div class="product-card__icon" aria-hidden="true">🥟</div>
+          <h3>Pastes</h3>
+          <p>Empanadas estilo pasty con rellenos salados para cuando el azúcar necesita refuerzos.</p>
+        </article>
+
+        <article class="product-card product-card--coffee">
+          <span class="product-card__number">05</span>
+          <div class="product-card__icon" aria-hidden="true">☕</div>
+          <h3>Café</h3>
+          <p>Calientito o frío, porque todo pan merece una bebida a su altura.</p>
+        </article>
+
+        <article class="product-card">
+          <span class="product-card__number">06</span>
+          <div class="product-card__icon" aria-hidden="true">🌀</div>
+          <h3>Roles de canela</h3>
+          <p>Esponjosos, especiados y coronados con esa gloria pegajosa que exige una servilleta.</p>
+        </article>
+
+        <article class="product-card product-card--featured">
+          <span class="product-card__number">07</span>
+          <div class="product-card__icon" aria-hidden="true">🧁</div>
+          <h3>Cupcakes</h3>
+          <p>Pequeños en tamaño, completamente incapaces de ser discretos.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===================== PRÓXIMAMENTE ===================== -->
+    <section class="coming-soon" id="proximamente" aria-labelledby="coming-title">
+      <div class="coming-soon__stamp" aria-hidden="true">
+        <span>En el</span>
+        <strong>horno</strong>
+        <span>todavía</span>
+      </div>
+
+      <div class="coming-soon__copy">
+        <p class="eyebrow">Estamos preparando los detalles</p>
+        <h2 id="coming-title">El menú completo viene en camino.</h2>
+        <p>
+          Muy pronto podrás consultar sabores, tamaños, rellenos, presentaciones
+          y precios desde aquí. Por ahora puedes escribirnos o llamarnos para
+          preguntar por disponibilidad.
+        </p>
+
+        <div class="coming-soon__tags" aria-label="Secciones que estarán disponibles próximamente">
+          <span>Menú</span>
+          <span>Catálogo de pasteles</span>
+          <span>Panes y Pastes</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================== CONTACTO ========================== -->
+    <section class="contact" aria-labelledby="contact-title">
+      <div class="contact__copy">
+        <p class="eyebrow">¿Ya traes antojo?</p>
+        <h2 id="contact-title">Hablemos de algo delicioso.</h2>
+        <p>Cuéntanos qué estás buscando y te ayudamos con gusto.</p>
+      </div>
+
+      <div class="contact__actions">
+        <a
+          class="contact-card contact-card--whatsapp"
+          href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20M%20Reposter%C3%ADa."
+          target="_blank"
+          rel="noopener"
+        >
+          <span>Escríbenos</span>
+          <strong>WhatsApp</strong>
+          <small>33 1398 1078 →</small>
+        </a>
+
+        <a class="contact-card contact-card--call" href="tel:+523313981078">
+          <span>O llámanos</span>
+          <strong>Llamar</strong>
+          <small>33 1398 1078 →</small>
+        </a>
+      </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <a class="site-footer__brand" href="./indexreposteria.html">
+      <img src="../assets/logo-m-reposteria.png" alt="" width="48" height="48">
+      <span><strong>M Repostería</strong><small>Hecho en familia</small></span>
+    </a>
+
+    <p>© <span id="current-year">2026</span> M Repostería · Guadalajara, Jalisco.</p>
+
+    <a class="site-footer__family" href="https://familiamaza.com/">Conoce Familia Maza →</a>
+  </footer>
+
+  <script>
+    // Menú para celular: abre y cierra la barra de navegación.
+    const menuButton = document.querySelector('.menu-button');
+    const navigation = document.querySelector('.main-nav');
+
+    if (menuButton && navigation) {
+      menuButton.addEventListener('click', () => {
+        const isOpen = navigation.classList.toggle('main-nav--open');
+        menuButton.setAttribute('aria-expanded', String(isOpen));
+      });
+
+      navigation.querySelectorAll('a').forEach((link) => {
+        link.addEventListener('click', () => {
+          navigation.classList.remove('main-nav--open');
+          menuButton.setAttribute('aria-expanded', 'false');
+        });
+      });
+    }
+
+    // El año del pie de página se actualiza solo.
+    document.querySelector('#current-year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>
