@@ -106,5 +106,29 @@ window.CATALOGO_PASTELES = [
     tipos: ["cumpleaños", "cupcakes", "adulto", "mujer", "niña", "luna", "elegante"],
     imagen: "./catalogo/pastel-003-dorado.png",
     descripcion: "Hermosos cupcakes con formas de luna de pasta."
-  }
+  },
+    {
+    publicar: true,
+    numero: "004",
+    nombre: "Pastel Floreado",
+    tipos: ["cumpleaños", "adulto", "mujer", "niña", "flores", "elegante"],
+    imagen: "./catalogo/pastel-004-flores.png",
+    descripcion: "Pastel elegante con flores de betun."
+  },
+    {
+    publicar: true,
+    numero: "005",
+    nombre: "Pastel en forma de Gato",
+    tipos: ["cumpleaños", "adulto", "mujer", "niña", "niño", "gato"],
+    imagen: "./catalogo/pastel-005-forma-gato.png",
+    descripcion: "Impresionante pastel en forma de gato."
+  },
+    {
+    publicar: true,
+    numero: "006",
+    nombre: "Pastel en forma de cara de Mike Wazowski",
+    tipos: ["cumpleaños", "niña", "niño"],
+    imagen: "./catalogo/pastel-006-mike.png",
+    descripcion: "Pastel en forma de la carita de Mike Wazowski de Monsters Inc."
+  },
 ];
