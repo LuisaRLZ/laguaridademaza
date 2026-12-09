@@ -3,29 +3,93 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>La Guarida de Maza · Mariscos</title>
-  <meta name="description" content="Mariscos, ceviches y aguachiles en Guadalajara.">
-  <!-- ../ significa “sube una carpeta”. Estamos en /mariscos y buscamos /assets. -->
-  <link rel="stylesheet" href="../assets/brand-page.css">
+
+  <title>La Guarida de Maza · Próximamente</title>
+  <meta
+    name="description"
+    content="La Guarida de Maza está preparando algo delicioso. Muy pronto: ceviches, aguachiles y mariscos en Guadalajara."
+  >
+  <meta name="theme-color" content="#072f3b">
+
+  <!-- Esta página tiene su propio CSS para poder modificarla sin afectar las otras marcas. -->
+  <link rel="stylesheet" href="./styles.css">
 </head>
-<body class="brand-page brand-sea">
-  <main class="brand-shell">
-    <!-- ../ nos regresa desde /mariscos/ hasta la portada principal. -->
-    <a class="brand-back" href="../">Volver a las tres marcas</a>
 
-    <section class="brand-hero">
-      <p class="brand-hero__label">Mariscos · Página provisional</p>
-      <!-- AQUÍ CAMBIAS EL NOMBRE si al final registran uno distinto. -->
-      <h1>La Guarida de Maza</h1>
-      <p class="brand-hero__intro">Ceviches, aguachiles y mariscos preparados al momento. Este espacio está listo para recibir el menú, fotografías, horarios y pedidos por WhatsApp.</p>
-      <!-- El mensaje ya dice “marisquería” para saber desde qué página llegaron. -->
-      <a class="brand-action" href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20informaci%C3%B3n%20de%20la%20marisquer%C3%ADa.">Pedir por WhatsApp</a>
-    </section>
+<body>
+  <div class="page">
+    <!-- Burbujas decorativas; no contienen información importante. -->
+    <span class="bubbles" aria-hidden="true"></span>
 
-    <section class="brand-note">
-      <h2>Zona todavía en construcción 🐟</h2>
-      <p>Esta página es un placeholder funcional. Más adelante puedes reemplazar esta caja por menú, precios, galería y mapa sin tocar la portada de las tres marcas.</p>
-    </section>
-  </main>
+    <header class="site-header">
+      <a class="wordmark" href="../" aria-label="Volver a la página principal">
+        <span class="wordmark__mark" aria-hidden="true">M</span>
+        <span class="wordmark__copy">
+          <strong>La Guarida de Maza</strong>
+          <small>Mariscos en familia</small>
+        </span>
+      </a>
+
+      <a class="back-link" href="../">← Ver las tres marcas</a>
+    </header>
+
+    <main class="hero">
+      <div class="hero__copy">
+        <p class="status">Página en construcción</p>
+
+        <h1>
+          Algo delicioso
+          <span>viene nadando.</span>
+        </h1>
+
+        <p class="hero__intro">
+          Estamos preparando la nueva casa digital de La Guarida de Maza:
+          un rincón para descubrir el menú, consultar horarios y pedir tus
+          favoritos. Muy pronto podrás encontrar aquí todo lo necesario para
+          calmar un antojo peligrosamente marino.
+        </p>
+
+        <div class="menu-hint" aria-label="Productos que ofreceremos">
+          <span>Ceviches</span>
+          <span>Aguachiles</span>
+          <span>Mariscos</span>
+        </div>
+
+        <div class="actions">
+          <!--
+            Para cambiar el teléfono, modifica los números después de wa.me/.
+            Deben ir juntos, incluyendo 52 de México, pero sin signo +.
+          -->
+          <a
+            class="button button--primary"
+            href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20informaci%C3%B3n%20de%20La%20Guarida%20de%20Maza."
+            target="_blank"
+            rel="noopener"
+          >
+            Escríbenos por WhatsApp
+          </a>
+
+          <a class="button button--secondary" href="../#visitanos">
+            Ver ubicación
+          </a>
+        </div>
+      </div>
+
+      <div class="logo-stage">
+        <div class="logo-card">
+          <!-- Este es el archivo que puedes reemplazar sin tocar el HTML. -->
+          <img
+            src="../assets/logo-guarida-maza.png"
+            alt="Logo de La Guarida de Maza"
+            width="1168"
+            height="1166"
+          >
+        </div>
+        <span class="logo-tag">¡Te esperamos pronto!</span>
+      </div>
+    </main>
+
+    <div class="wave" aria-hidden="true"></div>
+    <p class="footer-note">Hecho en familia · Guadalajara, Jalisco</p>
+  </div>
 </body>
 </html>
