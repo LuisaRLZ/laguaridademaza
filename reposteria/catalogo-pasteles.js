@@ -49,12 +49,12 @@
       .trim();
   }
 
-  function compareDesignNumbers(a, b) {
-    return a.numero.localeCompare(a.numero, "es", {
-      numeric: true,
-      sensitivity: "base"
-    });
-  }
+function compareDesignNumbers(a, b) {
+  return b.numero.localeCompare(a.numero, "es", {
+    numeric: true,
+    sensitivity: "base"
+  });
+}
 
   function uniqueCategories() {
     const categories = new Map();
