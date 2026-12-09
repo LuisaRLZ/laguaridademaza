@@ -84,15 +84,15 @@ window.CATALOGO_PASTELES = [
     ruta y pon publicar: true.
   */
   {
-    publicar: false,
+    publicar: true,
     numero: "001",
     nombre: "Margaritas rosas",
     tipos: ["cumpleaños", "adulto", "mujer", "flores", "rosa", "elegante"],
-    imagen: "./catalogo/pastel-001-margaritas.jpg",
+    imagen: "./catalogo/pastel-001-margaritas.png",
     descripcion: "Pastel rosa con margaritas blancas y detalles delicados."
   },
   {
-    publicar: false,
+    publicar: true,
     numero: "002",
     nombre: "Fiesta de dinosaurios",
     tipos: ["cumpleaños", "infantil", "niño", "dinosaurios", "verde"],
@@ -100,11 +100,11 @@ window.CATALOGO_PASTELES = [
     descripcion: "Diseño infantil en tonos verdes inspirado en dinosaurios."
   },
   {
-    publicar: false,
+    publicar: true,
     numero: "003",
     nombre: "Elegancia dorada",
     tipos: ["cumpleaños", "adulto", "mujer", "hombre", "dorado", "elegante"],
-    imagen: "./catalogo/pastel-003-dorado.webp",
+    imagen: "./catalogo/pastel-003-dorado.png",
     descripcion: "Diseño sobrio con acabado claro y detalles dorados."
   }
 ];
