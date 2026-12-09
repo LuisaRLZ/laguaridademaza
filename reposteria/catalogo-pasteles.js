@@ -50,7 +50,7 @@
   }
 
   function compareDesignNumbers(a, b) {
-    return a.numero.localeCompare(b.numero, "es", {
+    return a.numero.localeCompare(a.numero, "es", {
       numeric: true,
       sensitivity: "base"
     });
