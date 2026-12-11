@@ -20,6 +20,13 @@
   display: block;
 }
 
+.placeholder-logo img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
 .brand-page.brand-cake {
   --brand: #f4a9bd;
   --brand-dark: #6f2248;
