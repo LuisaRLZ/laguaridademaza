@@ -126,9 +126,57 @@ window.CATALOGO_PASTELES = [
     {
     publicar: true,
     numero: "006",
-    nombre: "Pastel en forma de cara de Mike Wazowski",
-    tipos: ["cumpleaños", "niña", "niño"],
+    nombre: "Pastel de XV años con flores de pisos",
+    tipos: ["XV años", "pisos", "flores"],
     imagen: "./catalogo/pastel-006-mike.png",
     descripcion: "Pastel en forma de la carita de Mike Wazowski de Monsters Inc."
+  },
+     {
+    publicar: true,
+    numero: "007",
+    nombre: "Pastel en forma de cara de Mike Wazowski",
+    tipos: ["cumpleaños", "niña", "niño"],
+    imagen: "./catalogo/pastel-007-xvflores.png",
+    descripcion: "Pastel en forma de la carita de Mike Wazowski de Monsters Inc."
+  },
+     {
+    publicar: true,
+    numero: "008",
+    nombre: "Pastel de XV años con flores de pisos",
+    tipos: ["XV años", "pisos", "flores"],
+    imagen: "./catalogo/pastel-008-xvflores.png",
+    descripcion: "Pastel de XV años con flores de pisos"
+  },
+     {
+    publicar: true,
+    numero: "009",
+    nombre: "Pastel en forma de cara de Mike Wazowski",
+    tipos: ["cumpleaños", "niña", "niño"],
+    imagen: "./catalogo/pastel-009-calaveras.png",
+    descripcion: "Pastel de XV años con flores de pisos."
+  },
+     {
+    publicar: true,
+    numero: "010",
+    nombre: "Pastel De Conejita Bailarina",
+    tipos: ["cumpleaños", "niña", "baby shower"],
+    imagen: "./catalogo/pastel-010-conejo.png",
+    descripcion: "Pastel De Conejita Bailarina."
+  },
+     {
+    publicar: true,
+    numero: "011",
+    nombre: "Pastel de XV años con flores de pisos",
+    tipos: ["Boda", "pisos", "flores", "liston"],
+    imagen: "./catalogo/pastel-011-bodas.png",
+    descripcion: "Pastel de Bodas con flores y liston de pisos."
+  },
+     {
+    publicar: true,
+    numero: "012",
+    nombre: "Pastel Redondo Alto con Flores Elegante",
+    tipos: ["cumpleaños", "niña", "mujer","flores"],
+    imagen: "./catalogo/pastel-012-flores.png",
+    descripcion: "Pastel Redondo Alto con Flores Elegante."
   },
 ];
