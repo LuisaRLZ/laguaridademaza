@@ -15,7 +15,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="./catalogo-pasteles.css?v=20261209-2">
+  <link rel="stylesheet" href="./catalogo-pasteles.css?v=20261212-1">
 </head>
 
 <body>
@@ -64,38 +64,28 @@
   </header>
 
   <main>
-    <!-- ========================== PORTADA ========================== -->
-    <section class="catalog-hero" aria-labelledby="catalog-title">
-      <div class="catalog-hero__copy">
-        <a class="back-link" href="./indexreposteria.html">← Volver a M Repostería</a>
-        <p class="eyebrow">Catálogo de diseños</p>
-        <h1 id="catalog-title">Encuentra el pastel<br><em>que estabas imaginando.</em></h1>
-        <p>
-          Busca por número, nombre o estilo. Puedes escribir algo tan específico
-          como <strong>“flores rosas”</strong> o como
-          <strong>“pastel para adulto”</strong>. Nosotros nos encargamos del resto. Tambien puedes enviarnos <strong>tu propio diseño por WhatsApp</strong> sin compromiso.
-        </p>
-      </div>
-
-      <div class="catalog-hero__art" aria-hidden="true">
-        <div class="cake-illustration">
-          <span class="cake-illustration__candle"></span>
-          <span class="cake-illustration__flame"></span>
-          <span class="cake-illustration__top"></span>
-          <span class="cake-illustration__middle"></span>
-          <span class="cake-illustration__bottom"></span>
-          <span class="cake-illustration__plate"></span>
+    <!-- ====================== BÚSQUEDA DIRECTA ====================== -->
+    <section class="catalog-section" id="catalogo" aria-labelledby="catalog-title">
+      <div class="catalog-intro">
+        <div class="catalog-intro__copy">
+          <p class="eyebrow">Catálogo de pasteles</p>
+          <h1 id="catalog-title">Busca el diseño perfecto de pastel</h1>
+          <p>Escribe el número, nombre o temática y encuentra tu favorito.</p>
         </div>
-        <span class="art-tag art-tag--one">Cumpleaños</span>
-        <span class="art-tag art-tag--two">Flores</span>
-        <span class="art-tag art-tag--three">Infantil</span>
-        <span class="art-spark art-spark--one">✦</span>
-        <span class="art-spark art-spark--two">✿</span>
-      </div>
-    </section>
 
-    <!-- ====================== BUSCADOR Y FILTROS ====================== -->
-    <section class="catalog-section" id="catalogo" aria-labelledby="results-title">
+        <div class="catalog-intro__help">
+          <p>
+            <strong>¿No encontraste lo que buscas?</strong>
+            <span>Mándanos tu idea o una captura y te ayudamos.</span>
+          </p>
+          <a
+            href="https://wa.me/523313981078?text=Hola%2C%20no%20encontr%C3%A9%20el%20dise%C3%B1o%20de%20pastel%20que%20busco.%20%C2%BFMe%20pueden%20ayudar%3F"
+            target="_blank"
+            rel="noopener"
+          >Enviar por WhatsApp →</a>
+        </div>
+      </div>
+
       <div class="search-panel">
         <div class="search-box">
           <label for="cake-search">Buscar un diseño</label>
