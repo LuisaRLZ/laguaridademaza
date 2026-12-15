@@ -65,6 +65,20 @@
   border: 1px solid rgba(72, 34, 53, 0.16);
   border-radius: 0.8rem;
   box-shadow: 3px 3px 0 rgba(72, 34, 53, 0.12);
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.delivery-platform:hover {
+  border-color: rgba(72, 34, 53, 0.42);
+  box-shadow: 5px 5px 0 rgba(72, 34, 53, 0.16);
+  transform: translateY(-2px);
+}
+
+.delivery-platform:focus-visible {
+  outline: 3px solid #a92f5f;
+  outline-offset: 3px;
 }
 
 .delivery-platform img {
