@@ -377,6 +377,16 @@ a {
   border-color: var(--detoria-dark);
 }
 
+.card-link--shortcut {
+  color: var(--cake-dark);
+  background: rgba(255, 255, 255, 0.88);
+  border-color: var(--cake-dark);
+}
+
+.card-link--shortcut:hover {
+  background: white;
+}
+
 .card-link--whatsapp {
   color: white;
   background: var(--whatsapp);
