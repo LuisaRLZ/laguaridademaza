@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Menú y precios | M Repostería</title>
+  <meta name="description" content="Consulta tamaños, precios y productos de M Repostería. Encuentra pasteles, café, pastes, roles, rebanadas y vasitos.">
+  <meta name="theme-color" content="#a92f5f">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./menu-page.css?v=20261216-1">
+  <link rel="stylesheet" href="../assets/delivery-strip.css?v=20261215-3">
+</head>
+
+<body>
+  <a class="skip-link" href="#menu">Saltar al menú</a>
+
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="brand" href="./indexreposteria.html" aria-label="Inicio de M Repostería">
+        <img src="../assets/logo-m-reposteria.png" alt="" width="58" height="58">
+        <span class="brand__name">M Repostería</span>
+      </a>
+
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation">
+        <span class="menu-button__bars" aria-hidden="true"></span>
+        <span class="menu-button__text">Explorar</span>
+      </button>
+
+      <nav class="main-nav" id="main-navigation" aria-label="Navegación de M Repostería">
+        <a class="main-nav__link main-nav__link--family" href="https://familiamaza.com/">← Familia Maza</a>
+        <a class="main-nav__link" href="./indexreposteria.html">Inicio</a>
+        <a class="main-nav__link main-nav__link--active" href="./menu.html">Menú</a>
+        <a class="main-nav__link" href="./catalogo-pasteles.html">Catálogo de pasteles</a>
+        <a class="main-nav__link main-nav__link--soon" href="./indexreposteria.html#proximamente">
+          Panes y Pastes <span>Pronto</span>
+        </a>
+        <a class="main-nav__button main-nav__button--whatsapp" href="https://wa.me/523313981078?text=Hola%2C%20vengo%20desde%20el%20men%C3%BA%20de%20M%20Reposter%C3%ADa%20y%20quisiera%20hacer%20un%20pedido." target="_blank" rel="noopener">WhatsApp</a>
+        <a class="main-nav__button main-nav__button--call" href="tel:+523313981078">Llamar</a>
+      </nav>
+    </div>
+  </header>
+
+  <aside class="delivery-strip" aria-label="Opciones de entrega a domicilio">
+    <div class="delivery-strip__inner">
+      <div class="delivery-strip__copy">
+        <span class="delivery-strip__eyebrow">Pide a domicilio</span>
+        <strong>¡Encuéntranos ya en Uber Eats, DiDi Food y Rappi!</strong>
+        <span>Busca tus favoritos y recíbelos sin salir de casa.</span>
+      </div>
+      <div class="delivery-strip__platforms" aria-label="Plataformas disponibles">
+        <a class="delivery-platform" href="https://www.ubereats.com/store-browse-uuid/e6e8be95-98d1-42fd-b005-f69952408a1d?diningMode=DELIVERY" target="_blank" rel="noopener noreferrer" aria-label="Pedir en Uber Eats; abre en una pestaña nueva"><img src="../assets/logo-uber-eats.png" alt="Uber Eats"></a>
+        <a class="delivery-platform" href="https://oia.didiglobal.com/dlp/b22Btw" target="_blank" rel="noopener noreferrer" aria-label="Pedir en DiDi Food; abre en una pestaña nueva"><img src="../assets/logo-didi-food.png" alt="DiDi Food"></a>
+        <a class="delivery-platform delivery-platform--round" href="https://www.rappi.com.mx/restaurantes/delivery/720874-m-reposteria-y-papeleria-detoria?utm_source=app&amp;utm_medium=deeplink&amp;utm_campaign=share" target="_blank" rel="noopener noreferrer" aria-label="Pedir en Rappi; abre en una pestaña nueva"><img src="../assets/logo-rappi-redondo.png" alt="Rappi"></a>
+      </div>
+    </div>
+  </aside>
+
+  <main class="menu-page" id="menu">
+    <section class="menu-intro" aria-labelledby="menu-title">
+      <p class="eyebrow">Menú de M Repostería</p>
+      <h1 id="menu-title">Elige algo rico. Nosotros hacemos el resto.</h1>
+      <p>Consulta tamaños, precios y opciones. Toca cualquier imagen para verla en grande.</p>
+    </section>
+
+    <div class="order-actions" aria-label="Opciones para hacer un pedido">
+      <button class="order-action order-action--copy" type="button" data-copy-order>
+        <span aria-hidden="true">▣</span>
+        <strong>Copiar formulario de pedido</strong>
+      </button>
+      <a class="order-action order-action--whatsapp" href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20hacer%20un%20pedido%20en%20M%20Reposter%C3%ADa." target="_blank" rel="noopener">
+        <span aria-hidden="true">✦</span>
+        <strong>Enviar WhatsApp</strong>
+      </a>
+      <a class="order-action order-action--call" href="tel:+523313981078">
+        <span aria-hidden="true">☎</span>
+        <strong>Llamar</strong>
+      </a>
+    </div>
+    <p class="copy-status" data-copy-status role="status" aria-live="polite"></p>
+
+    <section class="menu-section" aria-labelledby="cake-info-title">
+      <div class="section-heading">
+        <p class="eyebrow">Pasteles personalizados</p>
+        <h2 id="cake-info-title">Todo lo que necesitas para elegir y pedir</h2>
+      </div>
+
+      <div class="menu-gallery menu-gallery--featured">
+        <button class="menu-sheet" type="button" data-menu-image data-title="Tamaños y precios de pasteles" data-src="./menu/hoja-informativa-precios.png">
+          <img src="./menu/hoja-informativa-precios.png" alt="Hoja informativa con tamaños y precios de pasteles" fetchpriority="high">
+          <span>Ver tamaños y precios</span>
+        </button>
+        <button class="menu-sheet" type="button" data-menu-image data-title="Elige tu pastel: todo al mismo precio" data-src="./menu/hoja-informativa-todo-al-mismo-precio.png">
+          <img src="./menu/hoja-informativa-todo-al-mismo-precio.png" alt="Hoja informativa Todo al mismo precio con sabores, rellenos y cubiertas" loading="lazy">
+          <span>Ver sabores y opciones</span>
+        </button>
+        <button class="menu-sheet" type="button" data-menu-image data-title="Información para hacer tu pedido" data-src="./menu/hoja-informativa-pedido.png">
+          <img src="./menu/hoja-informativa-pedido.png" alt="Hoja informativa con los datos necesarios para hacer un pedido" loading="lazy">
+          <span>Ver cómo hacer tu pedido</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="menu-section" aria-labelledby="products-title">
+      <div class="section-heading">
+        <p class="eyebrow">También tenemos</p>
+        <h2 id="products-title">Antojos para cualquier momento</h2>
+      </div>
+
+      <div class="menu-gallery menu-gallery--products">
+        <button class="menu-sheet" type="button" data-menu-image data-title="Rebanadas de pastel" data-src="./menu/anuncio-rebanada.png">
+          <img src="./menu/anuncio-rebanada.png" alt="Anuncio de rebanadas de pastel" loading="lazy">
+          <span>Ver rebanadas</span>
+        </button>
+        <button class="menu-sheet" type="button" data-menu-image data-title="Cafés calientes y fríos" data-src="./menu/anuncio-cafes.png">
+          <img src="./menu/anuncio-cafes.png" alt="Menú de cafés calientes y fríos" loading="lazy">
+          <span>Ver cafés</span>
+        </button>
+        <button class="menu-sheet" type="button" data-menu-image data-title="Pastes" data-src="./menu/anuncio-pastes.png">
+          <img src="./menu/anuncio-pastes.png" alt="Anuncio de pastes" loading="lazy">
+          <span>Ver pastes</span>
+        </button>
+        <button class="menu-sheet" type="button" data-menu-image data-title="Roles de canela" data-src="./menu/anuncio-roles.png">
+          <img src="./menu/anuncio-roles.png" alt="Anuncio de roles de canela" loading="lazy">
+          <span>Ver roles</span>
+        </button>
+        <button class="menu-sheet" type="button" data-menu-image data-title="Vasitos dulces" data-src="./menu/anuncio-vasitos.png">
+          <img src="./menu/anuncio-vasitos.png" alt="Anuncio de vasitos dulces" loading="lazy">
+          <span>Ver vasitos</span>
+        </button>
+      </div>
+    </section>
+
+    <section class="order-footer" aria-labelledby="order-footer-title">
+      <div>
+        <p class="eyebrow">¿Ya elegiste?</p>
+        <h2 id="order-footer-title">Haz tu pedido</h2>
+        <p>Copia el formulario para tener todos los datos a la mano, mándanos WhatsApp o llámanos.</p>
+      </div>
+      <div class="order-actions" aria-label="Opciones finales para hacer un pedido">
+        <button class="order-action order-action--copy" type="button" data-copy-order>
+          <span aria-hidden="true">▣</span>
+          <strong>Copiar formulario de pedido</strong>
+        </button>
+        <a class="order-action order-action--whatsapp" href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20hacer%20un%20pedido%20en%20M%20Reposter%C3%ADa." target="_blank" rel="noopener">
+          <span aria-hidden="true">✦</span>
+          <strong>Enviar WhatsApp</strong>
+        </a>
+        <a class="order-action order-action--call" href="tel:+523313981078">
+          <span aria-hidden="true">☎</span>
+          <strong>Llamar</strong>
+        </a>
+      </div>
+      <p class="copy-status" data-copy-status role="status" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <dialog class="menu-dialog" id="menu-dialog" aria-labelledby="menu-dialog-title">
+    <div class="menu-dialog__bar">
+      <h2 id="menu-dialog-title">Vista ampliada</h2>
+      <button class="menu-dialog__close" type="button" aria-label="Cerrar imagen">×</button>
+    </div>
+    <div class="menu-dialog__viewer">
+      <button class="menu-dialog__nav menu-dialog__nav--previous" type="button" aria-label="Ver imagen anterior">‹</button>
+      <img src="" alt="">
+      <button class="menu-dialog__nav menu-dialog__nav--next" type="button" aria-label="Ver imagen siguiente">›</button>
+    </div>
+    <p>Toca fuera de la imagen o presiona Esc para cerrar.</p>
+  </dialog>
+
+  <footer class="site-footer">
+    <a class="site-footer__brand" href="./indexreposteria.html">
+      <img src="../assets/logo-m-reposteria.png" alt="" width="48" height="48">
+      <span><strong>M Repostería</strong><small>Hecho en familia</small></span>
+    </a>
+    <p>© <span id="current-year">2026</span> M Repostería · Guadalajara, Jalisco.</p>
+    <a class="site-footer__family" href="https://familiamaza.com/">Conoce Familia Maza →</a>
+  </footer>
+
+  <script src="./menu-page.js?v=20261216-1"></script>
+</body>
+</html>
