@@ -179,4 +179,84 @@ window.CATALOGO_PASTELES = [
     imagen: "./catalogo/pastel-012-flores.png",
     descripcion: "Pastel Redondo Alto con Flores Elegante."
   },
+  {
+    publicar: true,
+    numero: "013",
+    nombre: "Pastel de boda blanco de dos pisos con flores",
+    tipos: ["boda", "aniversario", "adulto", "mujer", "flores", "rosas", "blanco", "elegante", "dos pisos", "redondo"],
+    imagen: "./catalogo/pastel-013-rayado.png",
+    descripcion: "Pastel blanco de dos pisos con textura ondulada y arreglos florales elegantes."
+  },
+  {
+    publicar: true,
+    numero: "014",
+    nombre: "Pastel de Coraline en forma de corazón",
+    tipos: ["cumpleaños", "niña", "mujer", "corazón", "Coraline", "película", "personaje", "botones", "azul", "morado"],
+    imagen: "./catalogo/pastel-014-coraline.png",
+    descripcion: "Pastel azul en forma de corazón inspirado en Coraline, decorado con botones negros."
+  },
+  {
+    publicar: true,
+    numero: "015",
+    nombre: "Pastel torso con lencería roja",
+    tipos: ["cumpleaños", "adulto", "despedida de soltera", "mujer", "sensual", "lencería", "rojo", "torso", "personalizado"],
+    imagen: "./catalogo/pastel-015-torso.png",
+    descripcion: "Pastel artístico en forma de torso con lencería roja brillante y detalles de listón."
+  },
+  {
+    publicar: true,
+    numero: "016",
+    nombre: "Pastel verde menta con rosas blancas",
+    tipos: ["cumpleaños", "adulto", "mujer", "flores", "rosas", "verde", "menta", "blanco", "elegante", "redondo"],
+    imagen: "./catalogo/pastel-016-verde.png",
+    descripcion: "Pastel redondo verde menta con centro blanco, rosas y detalles de perlas."
+  },
+  {
+    publicar: true,
+    numero: "017",
+    nombre: "Pastel magenta con mariposas y perlas",
+    tipos: ["cumpleaños", "XV años", "mujer", "niña", "mariposas", "perlas", "rosa", "magenta", "elegante", "alto"],
+    imagen: "./catalogo/pastel-017-mariposas.png",
+    descripcion: "Pastel alto color magenta con mariposas tornasol y perlas plateadas."
+  },
+  {
+    publicar: true,
+    numero: "018",
+    nombre: "Pastel de Primera Comunión con cáliz",
+    tipos: ["primera comunión", "comunión", "religioso", "niño", "cáliz", "cruz", "uvas", "blanco", "dorado", "rectangular"],
+    imagen: "./catalogo/pastel-018-caliz.png",
+    descripcion: "Pastel rectangular blanco y dorado para Primera Comunión, decorado con cáliz, cruz, rosas y uvas."
+  },
+  {
+    publicar: true,
+    numero: "019",
+    nombre: "Pastel celestial de sol y luna",
+    tipos: ["cumpleaños", "adulto", "mujer", "hombre", "sol", "luna", "estrellas", "celestial", "azul", "dorado", "yin yang", "redondo"],
+    imagen: "./catalogo/pastel-019-luna.png",
+    descripcion: "Pastel redondo azul y dorado con diseño celestial de sol, luna, nubes y estrellas."
+  },
+  {
+    publicar: true,
+    numero: "020",
+    nombre: "Pastel de El cadáver de la novia",
+    tipos: ["cumpleaños", "adulto", "mujer", "Halloween", "gótico", "oscuro", "corazón", "azul", "negro", "mariposas", "película", "cadáver de la novia", "Tim Burton"],
+    imagen: "./catalogo/pastel-020-cadaver.png",
+    descripcion: "Pastel azul en forma de corazón inspirado en El cadáver de la novia, con mariposas y bordes negros."
+  },
+  {
+    publicar: true,
+    numero: "021",
+    nombre: "Pastel de Snoopy lila con flores",
+    tipos: ["cumpleaños", "infantil", "niña", "mujer", "Snoopy", "Peanuts", "personaje", "flores", "lila", "morado", "redondo"],
+    imagen: "./catalogo/pastel-021-snoopy.png",
+    descripcion: "Pastel lila de Snoopy decorado con flores rosas, pasto verde y efecto de betún escurrido."
+  },
+  {
+    publicar: true,
+    numero: "022",
+    nombre: "Pastel K-pop rosa y lila",
+    tipos: ["cumpleaños", "adolescente", "niña", "mujer", "K-pop", "música", "idols", "rosa", "lila", "morado", "rectangular", "personalizado"],
+    imagen: "./catalogo/pastel-022-kpop.png",
+    descripcion: "Pastel rectangular rosa y lila con temática K-pop, personajes, estrellas y detalles musicales."
+  },
 ];
