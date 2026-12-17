@@ -259,4 +259,85 @@ window.CATALOGO_PASTELES = [
     imagen: "./catalogo/pastel-022-kpop.png",
     descripcion: "Pastel rectangular rosa y lila con temática K-pop, personajes, estrellas y detalles musicales."
   },
+  {
+    publicar: true,
+    numero: "023",
+    nombre: "Pastel verde menta floral de tres pisos",
+    tipos: ["boda", "XV años", "quinceañera", "cumpleaños", "adulto", "mujer", "aniversario", "flores", "rosas", "verde menta", "blanco", "dorado", "perlas", "elegante", "tres pisos", "redondo"],
+    imagen: "./catalogo/pastel-023-menta.png",
+    descripcion: "Pastel verde menta de tres pisos con rosas blancas, hojas doradas, perlas y delicados detalles plateados."
+  },
+  {
+    publicar: true,
+    numero: "024",
+    nombre: "Pastel de león",
+    tipos: ["cumpleaños", "infantil", "niño", "niña", "bebé", "león", "animales", "safari", "selva", "amarillo", "naranja", "redondo"],
+    imagen: "./catalogo/pastel-024-leon.png",
+    descripcion: "Pastel redondo en forma de león, con rostro amarillo y melena de betún naranja."
+  },
+  {
+    publicar: true,
+    numero: "025",
+    nombre: "Pastel azul y blanco de dos pisos",
+    tipos: ["cumpleaños", "adulto", "mujer", "hombre", "aniversario", "azul", "azul rey", "blanco", "flores", "rosas", "elegante", "dos pisos", "redondo"],
+    imagen: "./catalogo/pastel-025-azul.png",
+    descripcion: "Pastel de dos pisos en azul rey y blanco, decorado con rosas, hojas verdes y puntos de betún."
+  },
+  {
+    publicar: true,
+    numero: "026",
+    nombre: "Pastel vintage blanco y dorado de 16 años",
+    tipos: ["cumpleaños", "16 años", "adolescente", "mujer", "XV años", "quinceañera", "vintage", "blanco", "dorado", "flores", "rosas", "perlas", "elegante", "personalizado", "dos pisos", "redondo"],
+    imagen: "./catalogo/pastel-026-vintage.png",
+    descripcion: "Pastel vintage de dos pisos en blanco y dorado, con flores, perlas, inicial y número personalizados."
+  },
+  {
+    publicar: true,
+    numero: "027",
+    nombre: "Pastel de dinosaurios de dos pisos",
+    tipos: ["cumpleaños", "infantil", "niño", "niña", "dinosaurios", "jurásico", "prehistoria", "volcán", "huevos", "verde", "azul", "naranja", "personalizado", "dos pisos", "redondo"],
+    imagen: "./catalogo/pastel-027-dinosaurios.png",
+    descripcion: "Pastel infantil de dinosaurios en dos pisos, con colores vivos, huevos, volcán, nombre y edad personalizados."
+  },
+  {
+    publicar: true,
+    numero: "028",
+    nombre: "Pastel blanco y dorado con rosas",
+    tipos: ["boda", "aniversario", "cumpleaños", "adulto", "mujer", "blanco", "dorado", "flores", "rosas", "perlas", "elegante", "rectangular", "escalonado"],
+    imagen: "./catalogo/pastel-028-bodas.png",
+    descripcion: "Pastel elegante blanco y dorado con rosas de betún, perlas y una cascada de esferas doradas."
+  },
+  {
+    publicar: true,
+    numero: "029",
+    nombre: "Pastel celestial azul de tres pisos",
+    tipos: ["cumpleaños", "adulto", "mujer", "hombre", "XV años", "quinceañera", "celestial", "luna", "estrellas", "espacio", "noche", "azul marino", "plateado", "tres pisos", "redondo"],
+    imagen: "./catalogo/pastel-029-luna.png",
+    descripcion: "Pastel azul marino de tres pisos con lunas, estrellas, cadenas de perlas y detalles plateados."
+  },
+  {
+    publicar: true,
+    numero: "030",
+    nombre: "Pastel azul de mariposas de tres pisos",
+    tipos: ["XV años", "quinceañera", "cumpleaños", "adulto", "mujer", "boda", "mariposas", "azul", "turquesa", "dorado", "degradado", "perlas", "elegante", "tres pisos", "redondo"],
+    imagen: "./catalogo/pastel-030-mariposas.png",
+    descripcion: "Pastel azul degradado de tres pisos con textura ondulada, perlas y mariposas turquesa, doradas y plateadas."
+  },
+  {
+    publicar: true,
+    numero: "031",
+    nombre: "Pastel de Moana de dos pisos",
+    tipos: ["cumpleaños", "infantil", "niña", "Moana", "Disney", "princesa", "tropical", "océano", "playa", "flores", "naranja", "blanco", "personalizado", "dos pisos", "redondo"],
+    imagen: "./catalogo/pastel-031-moana.png",
+    descripcion: "Pastel infantil de Moana en dos pisos, con flores tropicales, detalles naranjas y felicitación personalizada."
+  },
+  {
+    publicar: true,
+    numero: "032",
+    nombre: "Pastel de Minnie Mouse rosa",
+    tipos: ["cumpleaños", "infantil", "niña", "Minnie", "Minnie Mouse", "Disney", "ratoncita", "personaje", "rosa", "negro", "moño", "personalizado", "forma especial"],
+    imagen: "./catalogo/pastel-032-mimi.png",
+    descripcion: "Pastel rosa con la cara y las orejas de Minnie Mouse, moño de lunares y felicitación personalizada."
+  },
+
 ];
