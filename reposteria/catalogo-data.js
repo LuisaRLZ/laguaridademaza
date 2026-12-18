@@ -340,4 +340,85 @@ window.CATALOGO_PASTELES = [
     descripcion: "Pastel rosa con la cara y las orejas de Minnie Mouse, moño de lunares y felicitación personalizada."
   },
 
+  {
+    publicar: true,
+    numero: "033",
+    nombre: "Pastel rosa de bautizo con cruz",
+    tipos: ["bautizo", "bautismo", "religioso", "bebé", "niña", "cruz", "rosa", "blanco", "rectangular", "Camila", "personalizado"],
+    imagen: "./catalogo/pastel-033-bautizo.png",
+    descripcion: "Pastel rectangular blanco y rosa para bautizo, decorado con cruz de perlas y el nombre personalizado."
+  },
+  {
+    publicar: true,
+    numero: "034",
+    nombre: "Pastel vintage blanco y dorado con inicial",
+    tipos: ["cumpleaños", "16 años", "adolescente", "mujer", "vintage", "blanco", "dorado", "inicial", "letra J", "perlas", "flores", "rosas", "dos pisos", "redondo", "personalizado"],
+    imagen: "./catalogo/pastel-034-iniciales.png",
+    descripcion: "Pastel vintage de dos pisos en blanco y dorado, con flores, perlas, inicial y edad personalizadas."
+  },
+  {
+    publicar: true,
+    numero: "035",
+    nombre: "Pastel botánico con flores y hojas",
+    tipos: ["boda", "aniversario", "adulto", "pareja", "flores", "plantas", "hojas", "botánico", "verde", "blanco", "rectangular", "Margarita", "Juan", "personalizado"],
+    imagen: "./catalogo/pastel-035-plantas.png",
+    descripcion: "Pastel rectangular blanco con abundantes hojas verdes, flores delicadas y mensaje personalizado para pareja."
+  },
+  {
+    publicar: true,
+    numero: "036",
+    nombre: "Pastel de combi roja",
+    tipos: ["cumpleaños", "adulto", "hombre", "mujer", "combi", "Volkswagen", "camioneta", "auto", "vehículo", "viaje", "rojo", "azul", "blanco", "Jaime", "personalizado", "redondo"],
+    imagen: "./catalogo/pastel-036-combi.png",
+    descripcion: "Pastel redondo con una combi vintage roja y azul, detalles florales y felicitación personalizada."
+  },
+  {
+    publicar: true,
+    numero: "037",
+    nombre: "Pastel de Ferdinand",
+    tipos: ["cumpleaños", "infantil", "niño", "niña", "Ferdinand", "película", "toro", "animales", "cabrita", "flores", "verde", "blanco", "Sebastián", "personalizado", "redondo"],
+    imagen: "./catalogo/pastel-037-ferdinand.png",
+    descripcion: "Pastel infantil de Ferdinand con el toro y la cabrita, pasto, flores de colores y nombre personalizado."
+  },
+  {
+    publicar: true,
+    numero: "038",
+    nombre: "Pastel rectangular de Scarface",
+    tipos: ["cumpleaños", "adulto", "hombre", "Scarface", "Tony Montana", "película", "cine", "mafia", "gánster", "rojo", "negro", "blanco", "rectangular"],
+    imagen: "./catalogo/pastel-038-scarface.png",
+    descripcion: "Pastel rectangular inspirado en Scarface, con imagen central, bordes rojos y detalles negros."
+  },
+  {
+    publicar: true,
+    numero: "039",
+    nombre: "Pastel Happy Birthday de colores",
+    tipos: ["cumpleaños", "infantil", "niño", "niña", "adulto", "mujer", "hombre", "Happy Birthday", "letras", "colores", "arcoíris", "blanco", "divertido", "redondo"],
+    imagen: "./catalogo/pastel-039-birthday.png",
+    descripcion: "Pastel blanco redondo con letras de Happy Birthday, flores pequeñas y decoraciones alegres de muchos colores."
+  },
+  {
+    publicar: true,
+    numero: "040",
+    nombre: "Pastel corazón vintage con moños rojos",
+    tipos: ["cumpleaños", "23 años", "adulto", "mujer", "corazón", "vintage", "marfil", "crema", "rojo", "moños", "lazos", "cerezas", "romántico", "elegante", "personalizado", "forma especial"],
+    imagen: "./catalogo/pastel-040-corazon.png",
+    descripcion: "Pastel vintage en forma de corazón color marfil, decorado con moños rojos, cerezas y edad personalizada."
+  },
+  {
+    publicar: true,
+    numero: "041",
+    nombre: "Pastel minimalista de conejito",
+    tipos: ["cumpleaños", "infantil", "niño", "niña", "conejo", "conejito", "blanco", "amarillo", "colores", "minimalista", "Diego", "personalizado", "redondo"],
+    imagen: "./catalogo/pastel-041-conejo.png",
+    descripcion: "Pastel blanco minimalista con un conejito, letras de colores y felicitación personalizada."
+  },
+  {
+    publicar: true,
+    numero: "042",
+    nombre: "Pastel de Demon Slayer con flores",
+    tipos: ["cumpleaños", "adolescente", "niña", "mujer", "Demon Slayer", "Kimetsu no Yaiba", "anime", "manga", "personajes", "rosa", "negro", "blanco", "flores", "Leia", "personalizado", "redondo"],
+    imagen: "./catalogo/pastel-042-demonslayer.png",
+    descripcion: "Pastel de Demon Slayer con personajes del anime, flores rosas, detalles negros y nombre personalizado."
+  },
+
 ];
