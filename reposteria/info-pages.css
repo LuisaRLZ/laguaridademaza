@@ -1029,3 +1029,9 @@
     transition: none;
   }
 }
+
+
+/* Mantiene legible el texto descriptivo sobre el azul de Mercado Pago. */
+.payment-card--mercado > p {
+  color: rgba(255, 255, 255, 0.9);
+}
