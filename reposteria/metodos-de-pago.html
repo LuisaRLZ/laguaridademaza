@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
-  <link rel="stylesheet" href="./info-pages.css?v=20261219-3">
+  <link rel="stylesheet" href="./info-pages.css?v=20261219-4">
 </head>
 
 <body>
@@ -50,31 +50,12 @@
       <a class="info-nav__link" href="./catalogo-pasteles.html">🎂 Catálogo de pasteles</a>
       <a class="info-nav__link" href="./menu.html">$ Precios</a>
       <a class="info-nav__link info-nav__link--active" href="./metodos-de-pago.html" aria-current="page">▣ Métodos de pago</a>
+      <a class="info-nav__link info-nav__link--social" href="#redes-sociales">♥ Síguenos en redes sociales</a>
     </div>
   </nav>
 
-  <main class="info-page" id="contenido">
-    <section class="info-hero payment-hero" aria-labelledby="payment-title">
-      <div class="info-hero__copy">
-        <p class="eyebrow">Paga como te resulte más cómodo</p>
-        <h1 id="payment-title">Métodos de <em>pago.</em></h1>
-        <p class="info-hero__lead">
-          Aceptamos efectivo y todo tipo de tarjetas en persona. También puedes pagar
-          mediante depósito OXXO, transferencia bancaria o nuestro enlace de Mercado Pago.
-        </p>
-      </div>
-      <div class="info-hero__visual" aria-hidden="true">
-        <div class="info-badge">
-          <div>
-            <span class="info-badge__icon">▣</span>
-            <strong>Opciones sencillas y seguras</strong>
-            <small>Elige la que mejor funcione para ti.</small>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="payment-shell" aria-labelledby="options-title">
+  <main class="info-page payment-page" id="contenido">
+<section class="payment-shell" aria-labelledby="options-title">
       <div class="payment-shell__heading">
         <p class="section-kicker">Opciones disponibles</p>
         <h2 id="options-title">Escoge cómo pagar</h2>
@@ -179,6 +160,24 @@
       <a class="info-button" href="https://wa.me/523313981078?text=Hola%2C%20env%C3%ADo%20mi%20comprobante%20de%20pago%20para%20mi%20pedido%20en%20M%20Reposter%C3%ADa." target="_blank" rel="noopener">Enviar comprobante por WhatsApp</a>
     </section>
   </main>
+
+  <section class="social-strip" id="redes-sociales" aria-labelledby="social-title">
+    <div class="social-strip__copy">
+      <p class="section-kicker">Acompáñanos también por aquí</p>
+      <h2 id="social-title">Síguenos en redes sociales</h2>
+      <p>Encuentra novedades, diseños, antojos recién salidos y un nivel preocupante de amor por el pastel.</p>
+    </div>
+    <div class="social-strip__links" aria-label="Redes sociales de M Repostería">
+      <a class="social-link social-link--facebook" href="https://www.facebook.com/mreposteria3" target="_blank" rel="noopener noreferrer" aria-label="Seguir a M Repostería en Facebook; abre en una pestaña nueva">
+        <span class="social-link__icon" aria-hidden="true">f</span>
+        <span><small>Síguenos en</small><strong>Facebook</strong></span>
+      </a>
+      <a class="social-link social-link--instagram" href="https://www.instagram.com/mreposteria3/" target="_blank" rel="noopener noreferrer" aria-label="Seguir a M Repostería en Instagram; abre en una pestaña nueva">
+        <span class="social-link__icon" aria-hidden="true">◎</span>
+        <span><small>Síguenos en</small><strong>Instagram</strong></span>
+      </a>
+    </div>
+  </section>
 
   <footer class="site-footer">
     <a class="site-footer__brand" href="./indexreposteria.html">
