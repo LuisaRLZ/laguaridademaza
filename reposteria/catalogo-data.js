@@ -420,5 +420,93 @@ window.CATALOGO_PASTELES = [
     imagen: "./catalogo/pastel-042-demonslayer.png",
     descripcion: "Pastel de Demon Slayer con personajes del anime, flores rosas, detalles negros y nombre personalizado."
   },
+  {
+    publicar: true,
+    numero: "043",
+    nombre: "Pino de Navidad con esferas rojas",
+    tipos: ["Navidad", "navideño", "árbol de Navidad", "pino", "esferas", "verde", "rojo", "blanco", "redondo"],
+    imagen: "./catalogo/pastel-043-pinonavidad.png",
+    descripcion: "Pino verde con guirnaldas blancas y esferas rojas, rodeado de rosetones con puntos de colores."
+  },
+  {
+    publicar: true,
+    numero: "044",
+    nombre: "Pastel de zanahoria clásico",
+    tipos: ["zanahoria", "zanahorias", "clásico", "sencillo", "blanco", "naranja", "redondo"],
+    imagen: "./catalogo/pastel-044-zanahoria.png",
+    descripcion: "Cubierta blanca con textura de espátula y seis zanahorias pequeñas alrededor del borde."
+  },
+  {
+    publicar: true,
+    numero: "045",
+    nombre: "Foto en turquesa con perlas doradas",
+    tipos: ["cumpleaños", "infantil", "niño", "bebé", "foto", "fotografía", "personalizado", "azul", "turquesa", "blanco", "dorado", "Emiliano", "redondo"],
+    imagen: "./catalogo/pastel-045-fotopersona.png",
+    descripcion: "Foto enmarcada con betún blanco, ondas turquesa y perlas doradas sobre una base con dedicatoria."
+  },
+  {
+    publicar: true,
+    numero: "046",
+    nombre: "Pastel cuadrado en turquesa y dorado",
+    tipos: ["cumpleaños", "adulto", "hombre", "elegante", "blanco", "azul", "turquesa", "dorado", "personalizado", "Salvador", "cuadrado"],
+    imagen: "./catalogo/pastel-046-hombre.png",
+    descripcion: "Copetes de betún turquesa en una esquina, borde plisado blanco y felicitación en letras doradas."
+  },
+  {
+    publicar: true,
+    numero: "047",
+    nombre: "Chocolate con copos de nieve",
+    tipos: ["Navidad", "navideño", "invierno", "nieve", "copos de nieve", "chocolate", "drip cake", "blanco", "azul", "redondo"],
+    imagen: "./catalogo/pastel-047-choconavidad.png",
+    descripcion: "Baño de chocolate que cae por los lados, con copos de nieve blancos y chispas azules."
+  },
+  {
+    publicar: true,
+    numero: "048",
+    nombre: "Chocolate navideño con frutos rojos",
+    tipos: ["Navidad", "navideño", "invierno", "chocolate", "frutos rojos", "copos de nieve", "rosetones", "rojo", "verde", "redondo"],
+    imagen: "./catalogo/pastel-048-choconavidad.png",
+    descripcion: "Rosetones de chocolate con copos blancos, frutos rojos y hojas verdes."
+  },
+  {
+    publicar: true,
+    numero: "049",
+    nombre: "Rodolfo el reno entre pinos",
+    tipos: ["Navidad", "navideño", "posada", "infantil", "escolar", "Rodolfo", "reno", "pinos", "rojo", "verde", "blanco", "rectangular"],
+    imagen: "./catalogo/pastel-049-reno.png",
+    descripcion: "Reno de nariz roja entre dos pinos nevados, con un mensaje de Feliz Navidad al frente."
+  },
+  {
+    publicar: true,
+    numero: "050",
+    nombre: "Pastel rectangular con foto y esferas plateadas",
+    tipos: ["cumpleaños", "adolescente", "hombre", "foto", "fotografía", "personalizado", "azul", "blanco", "dorado", "plateado", "rectangular"],
+    imagen: "./catalogo/pastel-050-foto.png",
+    descripcion: "Foto grande con marco ondulado azul, esferas de espejo y felicitación en dorado."
+  },
+  {
+    publicar: true,
+    numero: "051",
+    nombre: "Flores amarillas y enredaderas",
+    tipos: ["cumpleaños", "mujer", "flores", "floral", "jardín", "plantas", "hojas", "enredaderas", "amarillo", "verde", "rojo", "blanco", "redondo"],
+    imagen: "./catalogo/pastel-051-plantas.png",
+    descripcion: "Flores amarillas sobre una cubierta blanca con guías de hojas verdes y flores rojas a los lados."
+  },
+  {
+    publicar: true,
+    numero: "052",
+    nombre: "Revelación con rosas blancas",
+    tipos: ["revelación de género", "revelación de sexo", "baby shower", "bebé", "niño", "niña", "flores", "rosas blancas", "blanco", "verde", "elegante", "redondo"],
+    imagen: "./catalogo/pastel-052-blancorevelacion.png",
+    descripcion: "Corona de rosas blancas y pequeños detalles verdes alrededor de un mensaje en letras negras."
+  },
+  {
+    publicar: true,
+    numero: "053",
+    nombre: "Rosas y olanes estilo vintage",
+    tipos: ["cumpleaños", "mujer", "niña", "vintage", "clásico", "flores", "rosas", "rosa", "blanco", "olanes", "personalizado", "Romina", "redondo"],
+    imagen: "./catalogo/pastel-053-flores.png",
+    descripcion: "Rosas de betún, hojas verdes y guirnaldas de olanes rosas con detalles dorados."
+  },
 
 ];
