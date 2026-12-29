@@ -16,6 +16,8 @@
   <link rel="stylesheet" href="./info-pages.css?v=20261219-4">
   <link rel="stylesheet" href="./menu-page.css?v=20261216-1">
   <link rel="stylesheet" href="../assets/delivery-strip.css?v=20261215-3">
+  <link rel="stylesheet" href="./express.css">
+  <script src="./express.js" defer></script>
 </head>
 
 <body>
@@ -75,7 +77,7 @@
   <main class="menu-page" id="menu">
     <section class="menu-intro" aria-labelledby="menu-title">
       <p class="eyebrow">Menú de M Repostería</p>
-      <h1 id="menu-title">Elige algo rico. Nosotros hacemos el resto.</h1>
+      <h1 id="menu-title">Menú y precios</h1>
       <p>Consulta tamaños, precios y opciones. Toca cualquier imagen para verla en grande.</p>
     </section>
 
@@ -94,6 +96,46 @@
       </a>
     </div>
     <p class="copy-status" data-copy-status role="status" aria-live="polite"></p>
+
+    <section class="express" aria-labelledby="express-title">
+      <div class="ex-heading">
+        <p class="ex-kicker">✦ M Repostería · Guadalajara</p>
+        <h2 id="express-title">Pastel exprés<br><em>personalizado</em></h2>
+        <p class="ex-time">Lo preparamos <strong>el mismo día</strong>, incluso en <b>menos de 1 hora</b> según disponibilidad.</p>
+      </div>
+      <figure class="ex-preview">
+        <img src="./menu/pastel-redvelvet-personalizado.png" alt="Pastel red velvet con imagen personalizada" width="1254" height="1254" fetchpriority="high">
+        <figcaption class="ex-price">Desde <strong>$180</strong></figcaption>
+      </figure>
+      <div class="ex-order">
+        <div class="ex-options" role="group" aria-label="Elige el decorado">
+          <button type="button" aria-pressed="true" value="personalizado">Personalizado</button>
+          <button type="button" aria-pressed="false" value="sencillo">Sencillo</button>
+        </div>
+        <div class="ex-options" role="group" aria-label="Elige el sabor del pan">
+          <button type="button" aria-pressed="false" value="vainilla">Vainilla</button>
+          <button type="button" aria-pressed="false" value="chocolate">Chocolate</button>
+          <button type="button" aria-pressed="true" value="redvelvet">Red velvet</button>
+          <button type="button" aria-pressed="false" value="zanahoria">Zanahoria</button>
+        </div>
+        <div aria-live="polite">
+          <p class="ex-desc" data-description="personalizado">Elige tu foto o personaje, la frase y los colores. Cuéntanos por WhatsApp o en las notas del pedido. Incluye imagen plastificada y decorado sencillo.</p>
+          <p class="ex-desc" data-description="sencillo" hidden>Pastel casero redondo con un decorado sencillo, sin imagen personalizada. El diseño varía según el día. Pregunta por los sabores y tamaños disponibles para hoy.</p>
+        </div>
+        <a class="ex-wa" href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20un%20pastel%20expr%C3%A9s." target="_blank" rel="noopener">Pedir por WhatsApp →</a>
+        <p class="ex-label">O pide a domicilio en tu app favorita</p>
+        <div class="ex-apps">
+          <a href="https://www.ubereats.com/store-browse-uuid/e6e8be95-98d1-42fd-b005-f69952408a1d?diningMode=DELIVERY" target="_blank" rel="noopener noreferrer"><img src="../assets/logo-uber-eats.png" alt="">Uber Eats</a>
+          <a href="https://oia.didiglobal.com/dlp/b22Btw" target="_blank" rel="noopener noreferrer"><img src="../assets/logo-didi-food.png" alt="">DiDi Food</a>
+          <a href="https://www.rappi.com.mx/restaurantes/1930509947-m-reposteria-y-papeleria-detoria" target="_blank" rel="noopener noreferrer"><img src="../assets/logo-rappi-redondo.png" alt="">Rappi</a>
+        </div>
+        <p class="ex-size">¿Son de 10 a 15 personas? Pide el tamaño chico.</p>
+        <div class="ex-links">
+          <a href="#cake-info-title">Tamaños y precios</a>
+          <a href="./catalogo-pasteles.html">Ver más diseños</a>
+        </div>
+      </div>
+    </section>
 
     <section class="menu-section" aria-labelledby="cake-info-title">
       <div class="section-heading">
