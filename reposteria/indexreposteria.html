@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
 
-  <title>M Repostería | Pasteles, pan, café y más en Guadalajara</title>
+  <title>M Repostería | Pasteles personalizados exprés en Guadalajara</title>
   <meta
     name="description"
-    content="Bienvenidos a M Repostería: pasteles, gelatinas, donas, pastes, café, roles de canela y cupcakes en Guadalajara."
+    content="Pasteles personalizados desde $180 en Guadalajara. Pide para hoy por WhatsApp, Uber Eats, DiDi Food o Rappi, según disponibilidad."
   >
   <meta name="theme-color" content="#a92f5f">
 
@@ -20,6 +20,8 @@
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./info-pages.css?v=20261219-4">
   <link rel="stylesheet" href="../assets/delivery-strip.css?v=20261215-3">
+  <link rel="stylesheet" href="./express.css">
+  <script src="./express.js" defer></script>
 </head>
 
 <body>
@@ -68,7 +70,47 @@
     </div>
   </nav>
 
-  <!-- ====================== ENTREGA A DOMICILIO ====================== -->
+  <main id="contenido">
+    <section class="express" aria-labelledby="express-title">
+      <div class="ex-heading">
+        <p class="ex-kicker">✦ M Repostería · Guadalajara</p>
+        <h1 id="express-title">Pastel exprés<br><em>personalizado</em></h1>
+        <p class="ex-time">Lo preparamos <strong>el mismo día</strong>, incluso en <b>menos de 1 hora</b> según disponibilidad.</p>
+      </div>
+      <figure class="ex-preview">
+        <img src="./menu/pastel-redvelvet-personalizado.png" alt="Pastel red velvet con imagen personalizada" width="1254" height="1254" fetchpriority="high">
+        <figcaption class="ex-price">Desde <strong>$180</strong></figcaption>
+      </figure>
+      <div class="ex-order">
+        <div class="ex-options" role="group" aria-label="Elige el decorado">
+          <button type="button" aria-pressed="true" value="personalizado">Personalizado</button>
+          <button type="button" aria-pressed="false" value="sencillo">Sencillo</button>
+        </div>
+        <div class="ex-options" role="group" aria-label="Elige el sabor del pan">
+          <button type="button" aria-pressed="false" value="vainilla">Vainilla</button>
+          <button type="button" aria-pressed="false" value="chocolate">Chocolate</button>
+          <button type="button" aria-pressed="true" value="redvelvet">Red velvet</button>
+          <button type="button" aria-pressed="false" value="zanahoria">Zanahoria</button>
+        </div>
+        <div aria-live="polite">
+          <p class="ex-desc" data-description="personalizado">Elige tu foto o personaje, la frase y los colores. Cuéntanos por WhatsApp o en las notas del pedido. Incluye imagen plastificada y decorado sencillo.</p>
+          <p class="ex-desc" data-description="sencillo" hidden>Pastel casero redondo con un decorado sencillo, sin imagen personalizada. El diseño varía según el día. Pregunta por los sabores y tamaños disponibles para hoy.</p>
+        </div>
+        <a class="ex-wa" href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20un%20pastel%20expr%C3%A9s." target="_blank" rel="noopener">Pedir por WhatsApp →</a>
+        <p class="ex-label">O pide a domicilio en tu app favorita</p>
+        <div class="ex-apps">
+          <a href="https://www.ubereats.com/store-browse-uuid/e6e8be95-98d1-42fd-b005-f69952408a1d?diningMode=DELIVERY" target="_blank" rel="noopener noreferrer"><img src="../assets/logo-uber-eats.png" alt="">Uber Eats</a>
+          <a href="https://oia.didiglobal.com/dlp/b22Btw" target="_blank" rel="noopener noreferrer"><img src="../assets/logo-didi-food.png" alt="">DiDi Food</a>
+          <a href="https://www.rappi.com.mx/restaurantes/1930509947-m-reposteria-y-papeleria-detoria" target="_blank" rel="noopener noreferrer"><img src="../assets/logo-rappi-redondo.png" alt="">Rappi</a>
+        </div>
+        <p class="ex-size">¿Son de 10 a 15 personas? Pide el tamaño chico.</p>
+        <div class="ex-links">
+          <a href="./menu.html#cake-info-title">Tamaños y precios</a>
+          <a href="./catalogo-pasteles.html">Ver más diseños</a>
+        </div>
+      </div>
+    </section>
+
   <aside class="delivery-strip" aria-label="Opciones de entrega a domicilio">
     <div class="delivery-strip__inner">
       <div class="delivery-strip__copy">
@@ -84,70 +126,14 @@
     </div>
   </aside>
 
-  <main id="contenido">
-    <!-- ========================== PORTADA ========================== -->
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero__copy">
-        <a class="family-link" href="https://familiamaza.com/">
-          <span aria-hidden="true">←</span> Volver a Familia Maza
-        </a>
-
-        <p class="eyebrow">Hecho en familia · Guadalajara</p>
-        <h1 id="hero-title">Un pequeño gusto<br><em>hace grande el día.</em></h1>
-        <p class="hero__intro">
-          Bienvenidos a M Repostería. Estamos preparando un espacio lleno de
-          pasteles, pan recién hecho, café y antojos dulces —con uno que otro
-          paste salado infiltrado en la fiesta.
-        </p>
-
-        <div class="hero__actions">
-          <a
-            class="button button--primary"
-            href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20M%20Reposter%C3%ADa."
-            target="_blank"
-            rel="noopener"
-          >Escríbenos por WhatsApp</a>
-          <a class="button button--secondary" href="#antojos">Conoce lo que viene</a>
-        </div>
-
-        <p class="hero__note">
-          <span aria-hidden="true">✦</span>
-          Nuestro catálogo de pasteles ya está abierto; el menú completo llegará próximamente.
-        </p>
-      </div>
-
-      <div class="hero__visual" aria-label="Logo de M Repostería rodeado de nuestros productos">
-        <span class="hero__flower hero__flower--one" aria-hidden="true">✿</span>
-        <span class="hero__flower hero__flower--two" aria-hidden="true">✿</span>
-        <span class="hero__sprinkle hero__sprinkle--one" aria-hidden="true"></span>
-        <span class="hero__sprinkle hero__sprinkle--two" aria-hidden="true"></span>
-
-        <div class="logo-stage">
-          <div class="logo-stage__ring"></div>
-          <img
-            src="../assets/logo-m-reposteria.png"
-            alt="M Repostería, monograma rosa con una margarita"
-            width="1120"
-            height="1128"
-          >
-        </div>
-
-        <span class="product-bubble product-bubble--cake">Pasteles</span>
-        <span class="product-bubble product-bubble--coffee">Café</span>
-        <span class="product-bubble product-bubble--bread">Pan recién hecho</span>
-      </div>
-    </section>
-
-    <!-- ===================== PRODUCTOS PLANEADOS ===================== -->
     <section class="products" id="antojos" aria-labelledby="products-title">
       <div class="section-heading">
         <div>
           <p class="eyebrow">Dulce, salado y cafecito</p>
-          <h2 id="products-title">Aquí habrá antojos<br>para todos los humores.</h2>
+          <h2 id="products-title">¿Qué más se te antoja?</h2>
         </div>
         <p>
-          Ésta es una probadita de lo que estamos preparando. Los sabores,
-          tamaños, diseños y precios llegarán con el menú completo.
+          Acompaña tu pastel con un café o prueba nuestros panes y pastes. <a href="./menu.html">Ver menú y precios →</a>
         </p>
       </div>
 
