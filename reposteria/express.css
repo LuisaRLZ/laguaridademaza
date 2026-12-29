@@ -1,0 +1,108 @@
+.express {
+  width: min(1180px, 100% - 2rem);
+  margin: clamp(1.4rem, 4vw, 3.5rem) auto;
+  display: grid;
+  grid-template-columns: 1.07fr 1fr;
+  gap: 1.3rem clamp(2rem, 5vw, 5rem);
+  align-content: center;
+  color: var(--cocoa);
+}
+.menu-page .express { width: 100%; }
+.ex-heading { align-self: end; }
+.ex-heading p, .ex-order p { margin: 0; }
+.ex-heading h1, .ex-heading h2 {
+  margin: .45rem 0 1rem;
+  font: 700 clamp(2.65rem, 5vw, 4.55rem)/1.04 "Playfair Display", Georgia, serif;
+  letter-spacing: -.04em;
+  color: var(--berry-dark);
+}
+.ex-heading em { color: var(--berry); }
+.ex-kicker {
+  color: var(--berry);
+  text-transform: uppercase;
+  font-size: .79rem;
+  letter-spacing: .13em;
+  font-weight: 800;
+}
+.ex-heading .ex-time { font-size: 1.09rem; line-height: 1.45; }
+.ex-time b { background: linear-gradient(transparent 63%, var(--vanilla) 63%); }
+.ex-preview {
+  grid-area: 1 / 2 / 3;
+  position: relative;
+  align-self: center;
+  margin: 0;
+}
+.ex-preview img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 45% 45% 2rem 2rem;
+  box-shadow: 0 14px 32px #641b3b19;
+}
+.ex-price {
+  position: absolute;
+  top: 3%; right: 1%;
+  display: grid;
+  place-content: center;
+  background: var(--vanilla);
+  color: var(--berry-dark);
+  width: clamp(6rem,10vw,8rem);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  text-align: center;
+  transform: rotate(9deg);
+  font-weight: 800;
+  line-height: 1.05;
+  outline: 1px dashed var(--berry);
+  outline-offset: -6px;
+  box-shadow: 0 5px 0 var(--berry-dark);
+}
+.ex-price strong { font-size: clamp(1.8rem,3vw,2.6rem); }
+.ex-order { align-self: start; }
+.ex-options, .ex-apps { display: flex; gap: .45rem; }
+.ex-options { margin-bottom: .7rem; }
+.ex-options button, .ex-apps a, .ex-wa {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: .45rem;
+  border-radius: 2rem;
+  min-height: 44px;
+  padding: .45rem .6rem;
+  border: 1px solid #d8b9c3;
+  color: var(--berry-dark);
+  background: var(--white);
+  cursor: pointer;
+  font: 800 .925rem/1.2 "DM Sans", system-ui, sans-serif;
+  text-decoration: none;
+  flex: 1;
+}
+.ex-options button[aria-pressed=true] { background: var(--berry); border-color: var(--berry); color: white; }
+.ex-options button:hover, .ex-apps a:hover { border-color: var(--berry); box-shadow: 0 2px var(--berry); }
+.ex-order .ex-desc { font-size: .99rem; line-height: 1.5; color: var(--cocoa-soft); }
+.ex-wa { background: #146a49; color: white; border: none; font-size: 1.05rem; min-height: 52px; margin: 1.1rem 0 .7rem; }
+.ex-wa:hover { background: #0c5136; }
+.ex-apps img { width: 29px; height: 29px; border-radius: 50%; }
+.ex-order .ex-label { font-size: .87rem; text-align: center; font-weight: 700; margin-bottom: .45rem; }
+.ex-links { display: flex; justify-content: center; gap: 1rem; font-size: .88rem; font-weight: 800; color: var(--berry); margin-top: 1rem; text-underline-offset: 4px; }
+@media(max-width: 970px) {
+  .ex-options button, .ex-apps a { padding: .4rem .25rem; font-size: .8rem; gap: .2rem; }
+  .ex-apps img { width: 23px; height: 23px; }
+}
+@media(max-width: 780px) {
+  .express { grid-template-columns: 1fr; max-width: 32rem; gap: .9rem; text-align: center; }
+  .ex-heading h1, .ex-heading h2 { font-size: clamp(2.2rem, 9vw, 3rem); margin: .3rem 0 .65rem; }
+  .ex-heading .ex-time, .ex-order .ex-desc { font-size: .94rem; }
+  .ex-preview { grid-area: auto; }
+  .ex-preview img { height: clamp(205px,60vw,315px); object-fit: cover; border-radius: 1.6rem; }
+  .ex-price { top: -.35rem; right: -.3rem; width: 5rem; font-size: .8rem; }
+  .ex-price strong { font-size: 1.49rem; }
+  .ex-options { gap: .27rem; }
+  .ex-options button { font-size: clamp(.72rem,3.25vw,.92rem); }
+  .ex-wa { margin-top: .8rem; }
+}
+@media(max-width: 400px) {
+  .ex-apps a { flex-direction: column; }
+  .ex-links { gap: .6rem; font-size: .8rem; }
+}
+.ex-order .ex-size { text-align: center; margin-top: 1rem; font-size: .89rem; }
