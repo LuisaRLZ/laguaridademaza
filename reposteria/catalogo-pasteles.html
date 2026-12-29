@@ -42,6 +42,27 @@
   <link rel="stylesheet" href="./catalogo-pasteles.css?v=20261230-1">
   <link rel="stylesheet" href="./info-pages.css?v=20261219-4">
   <link rel="stylesheet" href="../assets/delivery-strip.css?v=20261215-3">
+  <style>
+    .catalog-pdf {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: .45rem;
+      min-height: 2.8rem;
+      padding: .55rem 1rem;
+      color: white;
+      background: var(--berry);
+      border: 2px solid var(--cocoa);
+      border-radius: 999px;
+      font-size: .88rem;
+      font-weight: 800;
+      text-decoration: none;
+    }
+    .catalog-pdf:hover, .catalog-pdf:focus-visible { background: var(--berry-dark); }
+    @media (max-width: 660px) {
+      .catalog-pdf { flex-basis: 100%; }
+    }
+  </style>
 </head>
 
 <body>
@@ -150,6 +171,12 @@
       <div class="results-heading">
         <h2 id="results-title">Diseños disponibles</h2>
         <p class="results-count" id="results-count" role="status" aria-live="polite">Cargando catálogo…</p>
+        <a class="catalog-pdf" href="./catalogo/catalogo-pdf.pdf" target="_blank" rel="noopener" type="application/pdf" aria-label="Ver catálogo en PDF (abre en otra pestaña)">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+            <path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8M8 16h6"/>
+          </svg>
+          Ver catálogo en PDF
+        </a>
       </div>
 
       <!--
