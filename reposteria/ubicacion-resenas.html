@@ -63,6 +63,82 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./info-pages.css?v=20261219-4">
+  <style>
+    .visit {
+      width: min(1100px, 100% - 2rem);
+      margin: clamp(1.25rem, 4vw, 3.5rem) auto;
+      display: grid;
+      grid-template-columns: 1.55fr 1fr;
+      background: var(--white);
+      border: 1px solid var(--pink-soft);
+      border-radius: 2rem;
+      overflow: hidden;
+      box-shadow: 0 12px 34px #641b3b10;
+    }
+    .visit section {
+      padding: clamp(1.4rem, 4vw, 3rem);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      justify-content: center;
+    }
+    .visit h1, .visit h2 {
+      margin: 0 0 .75rem;
+      font: 700 clamp(2rem, 4.2vw, 3.5rem)/1.08 "Playfair Display", Georgia, serif;
+      letter-spacing: -.035em;
+      color: var(--berry-dark);
+    }
+    .visit h1 { text-wrap: balance; }
+    .visit h1 em { color: var(--berry); }
+    .visit .visit-label {
+      display: flex;
+      gap: .45rem;
+      align-items: center;
+      color: var(--berry);
+      font-size: .8rem;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      margin: 0 0 .8rem;
+    }
+    .visit p { margin: 0; line-height: 1.5; }
+    .visit-place { font-size: 1.1rem; }
+    .visit-actions { display: flex; flex-wrap: wrap; gap: .65rem; margin: 1.3rem 0 .65rem; }
+    .visit .info-button { border: 1px solid transparent; font-family: inherit; font-weight: 800; line-height: 1.25; }
+    .visit .info-button:hover, .visit .info-button:focus-visible { transform: translateY(-1px); box-shadow: 0 4px 0 #641b3b30; }
+    .visit .visit-copy { cursor: pointer; border-color: var(--pink-soft); color: var(--berry-dark); }
+    .visit .visit-copy[hidden] { display: none; }
+    .visit-help { color: var(--green); font-weight: 700; font-size: .94rem; padding: .55rem 0; text-underline-offset: .22em; }
+    .visit-review {
+      background: radial-gradient(circle at top right, #a92f5f, var(--berry-dark) 80%);
+      color: white;
+    }
+    .visit-review h2 { color: white; font-size: clamp(1.75rem, 3vw, 2.4rem); }
+    .visit-review .info-button { margin-top: 1.3rem; background: var(--vanilla); color: var(--berry-dark); }
+    .visit-stars { color: var(--vanilla); letter-spacing: .18em; font-size: 1.4rem; margin-bottom: .65rem; }
+    .visit + .social-strip {
+      width: min(1100px, 100% - 2rem);
+      margin: 2rem auto;
+      background: none;
+      padding: 0;
+      border: 0;
+      box-shadow: none;
+      gap: 1rem;
+    }
+    .visit + .social-strip h2 { font-size: clamp(1.5rem, 3vw, 2rem); }
+    @media (max-width: 800px) {
+      .visit { grid-template-columns: 1fr; border-radius: 1.4rem; }
+      .visit section { padding: 1.4rem; }
+      .visit + .social-strip { grid-template-columns: 1fr; text-align: center; }
+      .visit + .social-strip .social-strip__links { justify-content: center; }
+    }
+    @media (max-width: 500px) {
+      .visit-actions { display: grid; width: 100%; }
+      .visit-help { align-self: center; }
+      .visit-review .info-button { width: 100%; }
+      .visit-place { font-size: 1rem; }
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -103,76 +179,33 @@
     </div>
   </nav>
 
-  <main class="info-page" id="contenido">
-    <section class="info-hero" aria-labelledby="location-title">
-      <div class="info-hero__copy">
-        <p class="eyebrow">Visítanos en Guadalajara</p>
-        <h1 id="location-title">Visítanos en <em>Oblatos, Guadalajara</em></h1>
-        <p class="info-hero__lead">
-          Ven a conocer M Repostería, recoge tu pedido o simplemente déjate tentar
-          por algo rico. Estamos en la colonia Oblatos y Google Maps puede llevarte
-          directamente hasta nuestra puerta.
-        </p>
+  <main class="visit" id="contenido">
+    <section aria-labelledby="location-title">
+      <p class="visit-label">
+        <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/>
+        </svg>
+        M Repostería · Ubicación
+      </p>
+      <h1 id="location-title">Hacienda Los Belenes <em>1378</em></h1>
+      <p class="visit-place">Colonia Oblatos, 44719 Guadalajara, Jalisco</p>
+      <div class="visit-actions">
+        <a class="info-button info-button--primary" href="https://maps.app.goo.gl/TkpsYjee98osNuP76" target="_blank" rel="noopener">Abrir en Google Maps <span aria-hidden="true">↗</span></a>
+        <button class="info-button visit-copy" type="button" hidden aria-live="polite">Copiar dirección</button>
       </div>
-      <div class="info-hero__visual" aria-hidden="true">
-        <div class="info-badge">
-          <div>
-            <span class="info-badge__icon">⌖</span>
-            <strong>Oblatos,<br>Guadalajara</strong>
-            <small>Pasteles, pan, café y antojos hechos en familia.</small>
-          </div>
-        </div>
-      </div>
+      <a class="visit-help" href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20ayuda%20para%20ubicar%20M%20Reposter%C3%ADa." target="_blank" rel="noopener">Pedir indicaciones por WhatsApp</a>
     </section>
-
-    <section class="info-section location-grid" aria-label="Dirección y reseñas">
-      <article class="location-card">
-        <div>
-          <div class="location-pin" aria-hidden="true"><span>●</span></div>
-          <h2>Aquí nos encuentras</h2>
-          <address class="address">
-            Hacienda Los Belenes 1378<br>
-            Colonia Oblatos<br>
-            44719 Guadalajara, Jalisco
-          </address>
-        </div>
-        <div class="info-actions">
-          <a class="info-button info-button--primary" href="https://maps.app.goo.gl/TkpsYjee98osNuP76" target="_blank" rel="noopener">Abrir en Google Maps →</a>
-          <a class="info-button info-button--green" href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20ayuda%20para%20ubicar%20M%20Reposter%C3%ADa." target="_blank" rel="noopener">Preguntar por WhatsApp</a>
-        </div>
-      </article>
-
-      <article class="review-card">
-        <div class="review-stars" aria-label="Cinco estrellas">★★★★★</div>
-        <h2>¿Te gustó? Cuéntaselo a Google.</h2>
-        <p>
-          Cada reseña ayuda a que más personas de la zona encuentren nuestro trabajo.
-          Si probaste uno de nuestros productos o hicimos un pastel para un momento
-          especial, nos haría muchísima ilusión conocer tu experiencia.
-        </p>
-        <p>No tiene que ser una novela: unas palabras sinceras nos ayudan enormemente.</p>
-        <div class="info-actions">
-          <a class="info-button" href="https://g.page/r/CVrOVJrDCpbtEBM/review" target="_blank" rel="noopener">Dejar una reseña ★</a>
-        </div>
-        <p class="review-note">Gracias por apoyar a un negocio familiar e independiente. Cada estrella nos da combustible emocional para otra tanda de betún.</p>
-      </article>
-    </section>
-
-    <section class="info-cta" aria-labelledby="visit-help-title">
-      <div>
-        <p class="section-kicker">Antes de venir</p>
-        <h2 id="visit-help-title">¿Recoges un pedido?</h2>
-        <p>Si necesitas confirmar algún detalle o avisarnos que vienes en camino, escríbenos y con gusto te ayudamos.</p>
-      </div>
-      <a class="info-button info-button--green" href="https://wa.me/523313981078?text=Hola%2C%20voy%20a%20recoger%20un%20pedido%20en%20M%20Reposter%C3%ADa." target="_blank" rel="noopener">Enviar WhatsApp</a>
+    <section class="visit-review" aria-labelledby="review-title">
+      <div class="visit-stars" aria-hidden="true">★★★★★</div>
+      <h2 id="review-title">¿Cómo te fue en tu visita?</h2>
+      <p>Tu reseña ayuda a que más vecinos nos encuentren. ¡Gracias por apoyar a nuestra familia!</p>
+      <a class="info-button" href="https://g.page/r/CVrOVJrDCpbtEBM/review" target="_blank" rel="noopener">Dejar reseña en Google <span aria-hidden="true">↗</span></a>
     </section>
   </main>
 
   <section class="social-strip" id="redes-sociales" aria-labelledby="social-title">
     <div class="social-strip__copy">
-      <p class="section-kicker">Acompáñanos también por aquí</p>
       <h2 id="social-title">Síguenos en redes sociales</h2>
-      <p>Encuentra novedades, diseños, antojos recién salidos y un nivel preocupante de amor por el pastel.</p>
     </div>
     <div class="social-strip__links" aria-label="Redes sociales de M Repostería">
       <a class="social-link social-link--facebook" href="https://www.facebook.com/mreposteria3" target="_blank" rel="noopener noreferrer" aria-label="Seguir a M Repostería en Facebook; abre en una pestaña nueva">
@@ -195,5 +228,24 @@
     <a class="site-footer__family" href="https://familiamaza.com/">Conoce Familia Maza →</a>
   </footer>
   <script src="./info-pages.js?v=20261219-2"></script>
+  <script>
+    const copyAddress = document.querySelector('.visit-copy');
+    if (navigator.clipboard?.writeText) {
+      copyAddress.hidden = false;
+      let resetCopy;
+      copyAddress.addEventListener('click', async () => {
+        const street = document.querySelector('#location-title').textContent;
+        const city = document.querySelector('.visit-place').textContent;
+        try {
+          await navigator.clipboard.writeText(street + ', ' + city);
+          copyAddress.textContent = '✓ Dirección copiada';
+        } catch {
+          copyAddress.textContent = 'Selecciona la dirección para copiarla';
+        }
+        clearTimeout(resetCopy);
+        resetCopy = setTimeout(() => { copyAddress.textContent = 'Copiar dirección'; }, 3000);
+      });
+    }
+  </script>
 </body>
 </html>
