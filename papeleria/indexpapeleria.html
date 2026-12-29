@@ -7,7 +7,10 @@
 <meta name="description" content="Precios de copias, impresiones, útiles escolares y apoyo con trámites en Papelería Detoria, Guadalajara.">
 <meta name="theme-color" content="#501b30">
 <link rel="icon" href="../assets/logo-papeleria-detoria.png">
+<link rel="stylesheet" href="../assets/delivery-strip.css?v=20261215-3">
 <style>
+main .delivery-strip{width:100%;margin-top:0}
+.delivery-strip__copy strong{letter-spacing:normal;text-transform:none;color:var(--wine)}
 *{box-sizing:border-box}
 :root{--wine:#501b30;--red:#902746;--line:#ebdfd8}
 body{margin:0;background:#fffaf1;color:#34232a;font:1rem/1.45 system-ui,sans-serif}
@@ -19,7 +22,7 @@ nav a{text-decoration:none}
 nav a:hover,summary:hover{text-decoration:underline}
 nav a:last-child{background:var(--wine);color:white;border-radius:22px;padding:10px 16px}
 header{justify-content:flex-start;padding:18px 0 24px;gap:20px}
-img{width:clamp(72px,16vw,112px);aspect-ratio:1;object-fit:contain}
+header img{width:clamp(72px,16vw,112px);aspect-ratio:1;object-fit:contain}
 h1{font:700 clamp(1.65rem,5.8vw,2.7rem)/1.1 Georgia,serif;color:var(--wine);margin:4px 0 8px}
 p{margin:0;color:#745b61;font-size:.9rem}
 strong{color:var(--red);letter-spacing:.09em;text-transform:uppercase;font-size:.8rem}
@@ -50,6 +53,20 @@ footer{padding-block:26px 40px;flex-wrap:wrap;color:var(--wine);font-size:.93rem
   <a href="https://wa.me/523313981078?text=Hola%2C%20quisiera%20informaci%C3%B3n%20de%20Papeler%C3%ADa%20Detoria.">WhatsApp</a>
 </nav>
 <main id="menu" style="scroll-margin-top:75px">
+  <aside class="delivery-strip" aria-label="Opciones de entrega a domicilio">
+    <div class="delivery-strip__inner">
+      <div class="delivery-strip__copy">
+        <span class="delivery-strip__eyebrow">Entrega a domicilio</span>
+        <strong>¡Pide tus útiles e impresiones por plataforma!</strong>
+        <span>Elige Uber Eats, DiDi Food o Rappi.</span>
+      </div>
+      <div class="delivery-strip__platforms" aria-label="Plataformas disponibles">
+        <a class="delivery-platform" href="https://www.ubereats.com/store-browse-uuid/e6e8be95-98d1-42fd-b005-f69952408a1d?diningMode=DELIVERY" target="_blank" rel="noopener noreferrer" aria-label="Pedir en Uber Eats; abre en una pestaña nueva"><img src="../assets/logo-uber-eats.png" alt="Uber Eats"></a>
+        <a class="delivery-platform" href="https://oia.didiglobal.com/dlp/b22Btw" target="_blank" rel="noopener noreferrer" aria-label="Pedir en DiDi Food; abre en una pestaña nueva"><img src="../assets/logo-didi-food.png" alt="DiDi Food"></a>
+        <a class="delivery-platform delivery-platform--round" href="https://www.rappi.com.mx/restaurantes/1930509947-m-reposteria-y-papeleria-detoria" target="_blank" rel="noopener noreferrer" aria-label="Pedir en Rappi; abre en una pestaña nueva"><img src="../assets/logo-rappi-redondo.png" alt="Rappi"></a>
+      </div>
+    </div>
+  </aside>
   <header>
     <img src="../assets/logo-papeleria-detoria.png" alt="">
     <div><strong>Papelería Detoria</strong>
