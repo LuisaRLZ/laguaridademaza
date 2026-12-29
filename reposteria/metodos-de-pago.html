@@ -40,6 +40,97 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&amp;family=Playfair+Display:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
   <link rel="stylesheet" href="./info-pages.css?v=20261219-4">
+  <style>
+    .pay, .pay-social {
+      width: min(100% - 2rem, 900px);
+      margin: clamp(1.35rem, 3vw, 2.5rem) auto;
+    }
+    .pay h1 {
+      margin: 0 0 1.15rem;
+      color: var(--berry-dark);
+      font: 700 clamp(2rem, 4vw, 3rem)/1.1 "Playfair Display", Georgia, serif;
+      letter-spacing: -.035em;
+    }
+    .pay-list {
+      background: var(--white);
+      border: 1px solid #ecd8dc;
+      border-radius: 1.5rem;
+      box-shadow: 0 8px 26px #641b3b0a;
+    }
+    .pay-row {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: .75rem 1.3rem;
+      padding: 1.15rem clamp(1rem, 3vw, 2rem);
+    }
+    .pay-row + .pay-row { border-top: 1px solid #efdee3; }
+    .pay-row h2 {
+      color: var(--berry-dark);
+      font: 800 1.12rem/1.35 "DM Sans", system-ui, sans-serif;
+      margin: 0;
+    }
+    .pay-row p, .pay-note {
+      color: var(--cocoa-soft);
+      font-size: .94rem;
+      line-height: 1.5;
+      margin: .2rem 0 0;
+    }
+    .pay-row .pay-number {
+      color: var(--cocoa);
+      font: 700 clamp(1rem, 3vw, 1.26rem)/1.4 "DM Sans", system-ui, sans-serif;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: .055em;
+      overflow-wrap: anywhere;
+      user-select: all;
+    }
+    .pay-action {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 2.8rem;
+      width: 11.5rem;
+      padding: .6rem .9rem;
+      background: var(--blush);
+      border: 0;
+      border-radius: 2rem;
+      font: 800 .9rem/1.3 "DM Sans", system-ui, sans-serif;
+      color: var(--berry-dark);
+      text-decoration: none;
+      cursor: pointer;
+    }
+    .pay-action:hover { background: var(--pink-soft); }
+    .pay-action:focus-visible { outline: 3px solid var(--berry); outline-offset: 3px; }
+    .pay-row [data-copy-status]:not(:empty) {
+      grid-column: 1 / -1;
+      font-size: .85rem;
+    }
+    .pay-row [data-copy-status]:empty { display: none; }
+    .pay-receipt {
+      background: #edf6ef;
+      border-radius: 0 0 1.5rem 1.5rem;
+    }
+    .pay-receipt h2, .pay-receipt p { color: #224635; }
+    .pay-receipt .pay-action { background: #146a49; color: white; }
+    .pay-receipt .pay-action:hover { background: #0c5136; }
+    .pay-note { text-align: center; margin-top: 1rem; }
+    .pay-note a, .pay-social a { color: var(--berry-dark); font-weight: 700; text-underline-offset: .2em; }
+    .pay-social {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      gap: .3rem 1.25rem;
+      font-size: .93rem;
+    }
+    .pay-social h2 { font: inherit; margin: 0; color: var(--cocoa-soft); }
+    .pay-social a { padding: .65rem 0; }
+    @media (max-width: 620px) {
+      .pay-row { grid-template-columns: minmax(0, 1fr); gap: .6rem; padding: 1rem; }
+      .pay-action { width: 100%; }
+      .pay-social h2 { width: 100%; text-align: center; }
+    }
+  </style>
 </head>
 
 <body>
@@ -81,129 +172,61 @@
     </div>
   </nav>
 
-  <main class="info-page payment-page" id="contenido">
-<section class="payment-shell" aria-labelledby="options-title">
-      <div class="payment-shell__heading">
-        <p class="section-kicker">Opciones disponibles</p>
-        <h2 id="options-title">Escoge cómo pagar</h2>
-        <p>Si tienes alguna duda antes de realizar el pago, escríbenos por WhatsApp y con gusto confirmamos los datos contigo.</p>
-      </div>
+  <main class="pay" id="contenido">
+    <h1 id="options-title">Escoge cómo pagar</h1>
+    <div class="pay-list">
+      <section class="pay-row">
+        <div>
+          <h2>En el local</h2>
+          <p>Aceptamos efectivo y todo tipo de tarjetas al visitarnos o recoger tu pedido.</p>
+        </div>
+        <a class="pay-action" href="./ubicacion-resenas.html">Ver ubicación →</a>
+      </section>
 
-      <div class="payment-grid">
-        <article class="payment-card payment-card--cash">
-          <div class="payment-card__top">
-            <div>
-              <p class="payment-card__eyebrow">En nuestro local</p>
-              <h3>Efectivo</h3>
-            </div>
-            <span class="payment-card__icon" aria-hidden="true">$</span>
-          </div>
-          <p>Puedes pagar en efectivo directamente al visitarnos o al recoger tu pedido.</p>
-          <div class="payment-card__actions">
-            <a class="payment-link" href="./ubicacion-resenas.html">Ver ubicación</a>
-          </div>
-        </article>
+      <section class="pay-row">
+        <div>
+          <h2>Depósito en OXXO</h2>
+          <p>Tarjeta BBVA a nombre de <strong>M Repostería</strong></p>
+          <p class="pay-number">4152 3139 3946 4157</p>
+        </div>
+        <button class="pay-action" type="button" data-copy-payment="4152313939464157">Copiar tarjeta</button>
+        <span data-copy-status role="status" aria-live="polite"></span>
+      </section>
 
-        <article class="payment-card">
-          <div class="payment-card__top">
-            <div>
-              <p class="payment-card__eyebrow">En nuestro local</p>
-              <h3>Tarjetas</h3>
-            </div>
-            <span class="payment-card__icon" aria-hidden="true">▤</span>
-          </div>
-          <p>Aceptamos todo tipo de tarjetas al pagar en persona. Puedes elegir esta opción al visitarnos o recoger tu pedido.</p>
-          <div class="payment-card__actions">
-            <a class="payment-link" href="./ubicacion-resenas.html">Cómo llegar</a>
-          </div>
-        </article>
+      <section class="pay-row">
+        <div>
+          <h2>Transferencia bancaria</h2>
+          <p>CLABE interbancaria a nombre de <strong>M Repostería</strong></p>
+          <p class="pay-number">722969010755619469</p>
+        </div>
+        <button class="pay-action" type="button" data-copy-payment="722969010755619469">Copiar CLABE</button>
+        <span data-copy-status role="status" aria-live="polite"></span>
+      </section>
 
-        <article class="payment-card payment-card--oxxo">
-          <div class="payment-card__top">
-            <div>
-              <p class="payment-card__eyebrow">Depósito en OXXO</p>
-              <h3>Tarjeta BBVA</h3>
-            </div>
-            <span class="payment-card__icon" aria-hidden="true">O</span>
-          </div>
-          <p>Realiza tu depósito a la siguiente tarjeta a nombre de <strong>M Repostería</strong>.</p>
-          <div class="payment-data">
-            <span>Número de tarjeta</span>
-            <strong>4152 3139 3946 4157</strong>
-            <small>BBVA · M Repostería</small>
-          </div>
-          <div class="payment-card__actions">
-            <button class="copy-payment" type="button" data-copy-payment="4152313939464157">▣ Copiar número de tarjeta</button>
-            <p class="copy-status" data-copy-status role="status" aria-live="polite"></p>
-          </div>
-        </article>
+      <section class="pay-row">
+        <div>
+          <h2>Mercado Pago</h2>
+          <p>Paga en línea desde nuestro enlace oficial.</p>
+        </div>
+        <a class="pay-action" href="https://link.mercadopago.com.mx/familiamaza" target="_blank" rel="noopener noreferrer">Abrir Mercado Pago ↗</a>
+      </section>
 
-        <article class="payment-card payment-card--transfer">
-          <div class="payment-card__top">
-            <div>
-              <p class="payment-card__eyebrow">Transferencia bancaria</p>
-              <h3>CLABE interbancaria</h3>
-            </div>
-            <span class="payment-card__icon" aria-hidden="true">↗</span>
-          </div>
-          <p>Realiza tu transferencia a la siguiente CLABE a nombre de <strong>M Repostería</strong>.</p>
-          <div class="payment-data">
-            <span>CLABE interbancaria</span>
-            <strong>722969010755619469</strong>
-            <small>M Repostería</small>
-          </div>
-          <div class="payment-card__actions">
-            <button class="copy-payment" type="button" data-copy-payment="722969010755619469">▣ Copiar CLABE</button>
-            <p class="copy-status" data-copy-status role="status" aria-live="polite"></p>
-          </div>
-        </article>
+      <section class="pay-row pay-receipt" aria-labelledby="receipt-title">
+        <div>
+          <h2 id="receipt-title">Envíanos tu comprobante</h2>
+          <p>Si pagaste por transferencia, depósito en OXXO o Mercado Pago, envía el comprobante al <strong>33 1398 1078</strong> para identificar tu pedido.</p>
+        </div>
+        <a class="pay-action" href="https://wa.me/523313981078?text=Hola%2C%20env%C3%ADo%20mi%20comprobante%20de%20pago%20para%20mi%20pedido%20en%20M%20Reposter%C3%ADa." target="_blank" rel="noopener">Enviar por WhatsApp</a>
+      </section>
+    </div>
 
-        <article class="payment-card payment-card--mercado">
-          <div class="payment-card__top">
-            <div>
-              <p class="payment-card__eyebrow">Pago en línea</p>
-              <h3>Mercado Pago</h3>
-            </div>
-            <span class="payment-card__icon" aria-hidden="true">M</span>
-          </div>
-          <p>Abre nuestro enlace oficial de Mercado Pago y sigue las instrucciones para completar tu pago.</p>
-          <div class="payment-card__actions">
-            <a class="payment-link" href="https://link.mercadopago.com.mx/familiamaza" target="_blank" rel="noopener noreferrer">Abrir Mercado Pago →</a>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <section class="receipt-notice" aria-labelledby="receipt-title">
-      <div>
-        <p class="section-kicker" style="color:#ffe39b">Importante para identificar tu pago</p>
-        <h2 id="receipt-title">Envíanos tu comprobante</h2>
-        <p>
-          Si pagas mediante transferencia, depósito OXXO o el enlace de Mercado Pago,
-          envía tu comprobante al WhatsApp <strong>33 1398 1078</strong>. Así podremos
-          relacionarlo correctamente con tu pedido.
-        </p>
-      </div>
-      <a class="info-button" href="https://wa.me/523313981078?text=Hola%2C%20env%C3%ADo%20mi%20comprobante%20de%20pago%20para%20mi%20pedido%20en%20M%20Reposter%C3%ADa." target="_blank" rel="noopener">Enviar comprobante por WhatsApp</a>
-    </section>
+    <p class="pay-note">¿Tienes dudas antes de pagar? <a href="https://wa.me/523313981078?text=Hola%2C%20vengo%20desde%20la%20p%C3%A1gina%20de%20M%20Reposter%C3%ADa%20y%20quisiera%20informaci%C3%B3n." target="_blank" rel="noopener">Confirma los datos por WhatsApp.</a></p>
   </main>
 
-  <section class="social-strip" id="redes-sociales" aria-labelledby="social-title">
-    <div class="social-strip__copy">
-      <p class="section-kicker">Acompáñanos también por aquí</p>
-      <h2 id="social-title">Síguenos en redes sociales</h2>
-      <p>Encuentra novedades, diseños, antojos recién salidos y un nivel preocupante de amor por el pastel.</p>
-    </div>
-    <div class="social-strip__links" aria-label="Redes sociales de M Repostería">
-      <a class="social-link social-link--facebook" href="https://www.facebook.com/mreposteria3" target="_blank" rel="noopener noreferrer" aria-label="Seguir a M Repostería en Facebook; abre en una pestaña nueva">
-        <span class="social-link__icon" aria-hidden="true">f</span>
-        <span><small>Síguenos en</small><strong>Facebook</strong></span>
-      </a>
-      <a class="social-link social-link--instagram" href="https://www.instagram.com/mreposteria3/" target="_blank" rel="noopener noreferrer" aria-label="Seguir a M Repostería en Instagram; abre en una pestaña nueva">
-        <span class="social-link__icon" aria-hidden="true">◎</span>
-        <span><small>Síguenos en</small><strong>Instagram</strong></span>
-      </a>
-    </div>
+  <section class="pay-social" id="redes-sociales" aria-labelledby="social-title">
+    <h2 id="social-title">Síguenos en redes sociales</h2>
+    <a href="https://www.facebook.com/mreposteria3" target="_blank" rel="noopener noreferrer">Facebook</a>
+    <a href="https://www.instagram.com/mreposteria3/" target="_blank" rel="noopener noreferrer">Instagram</a>
   </section>
 
   <footer class="site-footer">
