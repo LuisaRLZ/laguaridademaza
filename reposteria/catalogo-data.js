@@ -508,5 +508,181 @@ window.CATALOGO_PASTELES = [
     imagen: "./catalogo/pastel-053-flores.png",
     descripcion: "Rosas de betún, hojas verdes y guirnaldas de olanes rosas con detalles dorados."
   },
+  {
+    publicar: true,
+    numero: "054",
+    nombre: "Clásico Nacional en la cancha",
+    tipos: ["cumpleaños", "fútbol", "deportes", "Chivas", "Guadalajara", "América", "Clásico Nacional", "cancha", "equipos", "niño", "hombre", "Ángel", "verde", "rectangular"],
+    imagen: "./catalogo/pastel-054-futbol.png",
+    descripcion: "Cancha de fútbol con los escudos del América y las Chivas, costados con los colores de ambos equipos y felicitación al frente."
+  },
+  {
+    publicar: true,
+    numero: "055",
+    nombre: "Flores rosas y letrero dorado",
+    tipos: ["cumpleaños", "mujer", "flores", "floral", "rosa", "fucsia", "blanco", "dorado", "Mary", "topper", "redondo"],
+    imagen: "./catalogo/pastel-055-flores.png",
+    descripcion: "Flores de betún en dos tonos de rosa, hojas verdes y un letrero ovalado con el nombre de la festejada."
+  },
+  {
+    publicar: true,
+    numero: "056",
+    nombre: "XV años con mariposas y rosas azules",
+    tipos: ["XV años", "15 años", "quinceañera", "adolescente", "mujer", "tres pisos", "mariposas", "corona", "azul rey", "blanco", "plateado", "rosetones", "elegante", "redondo"],
+    imagen: "./catalogo/pastel-056-xvazul.png",
+    descripcion: "Tres pisos con rosetones azul rey en la base, mariposas tornasol y una corona plateada junto al número 15."
+  },
+  {
+    publicar: true,
+    numero: "057",
+    nombre: "90 años con rosas blancas y doradas",
+    tipos: ["cumpleaños", "90 años", "adulto", "mujer", "abuela", "flores", "rosas blancas", "dorado", "elegante", "rectangular"],
+    imagen: "./catalogo/pastel-057-floresdoradas.png",
+    descripcion: "Rosas blancas con bordes dorados y hojas brillantes enmarcan una dedicatoria de 90 años."
+  },
+  {
+    publicar: true,
+    numero: "058",
+    nombre: "Rosas y flores para mamá",
+    tipos: ["Día de las Madres", "10 de mayo", "mamá", "mami", "mujer", "cumpleaños", "flores", "rosas", "rosa", "dorado", "rectangular"],
+    imagen: "./catalogo/pastel-058-flores.png",
+    descripcion: "Cuatro rosas en las esquinas, flores pequeñas y hojas doradas alrededor del mensaje «Felicidades Mami»."
+  },
+  {
+    publicar: true,
+    numero: "059",
+    nombre: "Ramo de rosas con moños",
+    tipos: ["Día de las Madres", "10 de mayo", "mamá", "mujer", "ramo", "rosas", "flores", "moños", "listones", "rosa", "blanco", "redondo"],
+    imagen: "./catalogo/pastel-059-ramo.png",
+    descripcion: "Ramo de rosas de betún con tallos verdes, borde rosa y moños de listón para celebrar el Día de las Madres."
+  },
+  {
+    publicar: true,
+    numero: "060",
+    nombre: "Lirios rosas y perlas",
+    tipos: ["flores", "lirios", "azucenas", "perlas", "rosa pastel", "blanco", "elegante", "mujer", "cumpleaños", "redondo"],
+    imagen: "./catalogo/pastel-060-flores.png",
+    descripcion: "Pastel alto en rosa suave con dos lirios en extremos opuestos, bordes blancos y grupos de perlitas."
+  },
+  {
+    publicar: true,
+    numero: "061",
+    nombre: "Goku y Shenlong con cupcakes",
+    tipos: ["cumpleaños", "infantil", "niño", "adolescente", "anime", "Dragon Ball Z", "Goku", "Shenlong", "Shenron", "dragón", "esferas del dragón", "cupcakes", "azul", "verde", "redondo"],
+    imagen: "./catalogo/pastel-061-goku.png",
+    descripcion: "Goku sobre una nube amarilla y un dragón verde que rodea el pastel, acompañado de cupcakes con estrellas."
+  },
+  {
+    publicar: true,
+    numero: "062",
+    nombre: "Cruz dorada en dos pisos",
+    tipos: ["bautizo", "primera comunión", "religioso", "niña", "cruz", "dorado", "rosa", "azul pastel", "blanco", "dos pisos", "redondo"],
+    imagen: "./catalogo/pastel-062-cruz.png",
+    descripcion: "Dos pisos blancos con pinceladas rosas y celestes, cruz dorada y nombre personalizado en la base."
+  },
+  {
+    publicar: true,
+    numero: "063",
+    nombre: "Primera comunión con uvas y espigas",
+    tipos: ["primera comunión", "religioso", "uvas", "trigo", "espigas", "flores", "rosas", "rosa", "blanco", "verde", "rectangular"],
+    imagen: "./catalogo/pastel-063-primeracomunion.png",
+    descripcion: "Un arco de uvas verdes, espigas y flores rodea la frase «Nuestra Primera Comunión» sobre un fondo blanco con vetas rosas."
+  },
+  {
+    publicar: true,
+    numero: "064",
+    nombre: "Corazón de rosas rojas",
+    tipos: ["amor", "aniversario", "San Valentín", "14 de febrero", "pareja", "romántico", "corazón", "rosas rojas", "flores", "rojo", "blanco", "te amo"],
+    imagen: "./catalogo/pastel-064-rosascorazon.png",
+    descripcion: "Pastel en forma de corazón con un borde de rosas rojas, hojas verdes y dedicatoria en letras doradas."
+  },
+  {
+    publicar: true,
+    numero: "065",
+    nombre: "Bautizo con mariposas doradas",
+    tipos: ["bautizo", "bebé", "niña", "mariposas", "flores", "rosetones", "azul", "blanco", "dorado", "rectangular"],
+    imagen: "./catalogo/pastel-065-mariposas.png",
+    descripcion: "Una franja diagonal de rosetones blancos, azules y dorados con mariposas sobre el pastel de bautizo."
+  },
+  {
+    publicar: true,
+    numero: "066",
+    nombre: "Gatito con fresas",
+    tipos: ["cumpleaños", "infantil", "niña", "adolescente", "gato", "gatito", "gatita", "kawaii", "animales", "fresas", "blanco", "rosa", "redondo"],
+    imagen: "./catalogo/pastel-066-gato.png",
+    descripcion: "Carita de gato con ojos cerrados, bigotes y orejitas rosas, con rebanadas de fresa en los costados."
+  },
+  {
+    publicar: true,
+    numero: "067",
+    nombre: "Dos pisos blancos con textura de pétalos",
+    tipos: ["boda", "aniversario", "primera comunión", "dos pisos", "blanco", "sencillo", "minimalista", "elegante", "texturizado", "pétalos", "redondo"],
+    imagen: "./catalogo/pastel-067-texturizado.png",
+    descripcion: "Dos pisos de betún blanco con hileras de pétalos en relieve y bordes de pequeñas flores."
+  },
+  {
+    publicar: true,
+    numero: "068",
+    nombre: "Gallina de granja",
+    tipos: ["cumpleaños", "infantil", "granja", "animales", "gallina", "gallo", "pollo", "aves", "blanco", "rojo", "redondo"],
+    imagen: "./catalogo/pastel-068-gallina.png",
+    descripcion: "Gallina con cresta roja, pico amarillo y cola de colores sobre un cuerpo redondeado con plumas de betún blanco."
+  },
+  {
+    publicar: true,
+    numero: "069",
+    nombre: "Ositos para revelación de género",
+    tipos: ["revelación de género", "revelación de sexo", "baby shower", "bebé", "niño o niña", "boy or girl", "ositos", "globos", "nubes", "rosa", "azul", "redondo"],
+    imagen: "./catalogo/pastel-069-revelacionositos.png",
+    descripcion: "Dos ositos con globos sobre nubes blancas y franjas azul y rosa con la pregunta «Boy or Girl» en dorado."
+  },
+  {
+    publicar: true,
+    numero: "070",
+    nombre: "Flork fabulosa con coleta",
+    tipos: ["cumpleaños", "mujer", "adolescente", "Flork", "meme", "divertido", "gracioso", "humor", "fabulosa", "rosa", "flores", "redondo"],
+    imagen: "./catalogo/pastel-070-flork.png",
+    descripcion: "Flork con coleta y mejillas rosas entre margaritas, con la frase «Un año más y me siento fabulosa»."
+  },
+  {
+    publicar: true,
+    numero: "071",
+    nombre: "Lirio lavanda con perlitas",
+    tipos: ["cumpleaños", "mujer", "flores", "lirio", "azucena", "lavanda", "lila", "morado", "violeta", "blanco", "perlas", "elegante", "redondo"],
+    imagen: "./catalogo/pastel-071-lirio.png",
+    descripcion: "Un lirio grande en tonos lavanda sobre fondo blanco, con flores pequeñas, perlas y un borde de betún lila."
+  },
+  {
+    publicar: true,
+    numero: "072",
+    nombre: "Carita feliz con fresas y velas",
+    tipos: ["cumpleaños", "infantil", "niña", "carita feliz", "sonrisa", "kawaii", "fresas", "velas", "rosa", "blanco", "drip cake", "redondo"],
+    imagen: "./catalogo/pastel-072-carita.png",
+    descripcion: "Pastel rosa con una carita sonriente, cubierta blanca ondulada y fresas alrededor de las velas de colores."
+  },
+  {
+    publicar: true,
+    numero: "073",
+    nombre: "Primer cumpleaños de Monsters Inc.",
+    tipos: ["cumpleaños", "primer cumpleaños", "1 año", "niña", "bebé", "infantil", "Monsters Inc", "Monstruos S.A.", "Disney", "Pixar", "Boo", "Mike Wazowski", "Sulley", "Sullivan", "dos pisos", "lila", "verde", "Eliana", "redondo"],
+    imagen: "./catalogo/pastel-073-monstersinc.png",
+    descripcion: "Boo junto al número uno en el piso superior, con Mike y Sulley a los lados de la puerta y el nombre en letras de colores."
+  },
+  {
+    publicar: true,
+    numero: "074",
+    nombre: "70 años con rosas y perlas doradas",
+    tipos: ["cumpleaños", "70 años", "adulto", "mujer", "abuela", "flores", "rosas", "perlas", "rosa", "blanco", "dorado", "elegante", "rectangular"],
+    imagen: "./catalogo/pastel-074-floresyperlitas.png",
+    descripcion: "Rosas en una esquina y perlitas rosas y doradas sobre una cubierta blanca, con velas del número 70."
+  },
+  {
+    publicar: true,
+    numero: "075",
+    nombre: "Torito de fleco y cuernos blancos",
+    tipos: ["cumpleaños", "infantil", "animales", "granja", "toro", "torito", "vaquita", "vaca", "ganadería", "vaquero", "cuernos", "café", "marrón", "rosa", "redondo"],
+    imagen: "./catalogo/pastel-075-toro.png",
+    descripcion: "Torito de betún con fleco oscuro, cuernos blancos, orejas redondas y la lengua de fuera."
+  },
 
 ];
